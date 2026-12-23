@@ -1,12 +1,11 @@
-{
-  "version": "v5_2",
-  "sites": [
-    {
-      "id": "site-001",
-      "lat": -3.3465,
-      "lon": 114.6118,
-      "ring1_m": 650,
-      "ring2_m": 1000
-    }
-  ]
-}
+name = "air-fwa-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+routes = [
+  { pattern = "air.pasangwifikalsel.site/api/*", zone_name = "pasangwifikalsel.site" }
+]
+
+[[kv_namespaces]]
+binding = "FWA_KV"
+id = "<8302a5ad8531439bb57216a64151a51d>"
