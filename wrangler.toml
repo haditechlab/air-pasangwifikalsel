@@ -8,4 +8,4 @@ routes = [
 
 [[kv_namespaces]]
 binding = "FWA_KV"
-id = "<8302a5ad8531439bb57216a64151a51d>"
+id = "8302a5ad8531439bb57216a64151a51d"
