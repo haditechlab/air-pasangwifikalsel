@@ -2,14 +2,16 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
-    // 1. Batasi origin yang diizinkan (sesuaikan jika perlu testing lokal)
+    // 1. Batasi origin yang diizinkan
     const allowedOrigins = new Set([
       "https://air.pasangwifikalsel.site",
       "https://pasangwifikalsel.site",
     ]);
     const origin = request.headers.get("Origin") || "";
     const corsHeaders = {
-      "Access-Control-Allow-Origin": allowedOrigins.has(origin) ? origin : "https://air.pasangwifikalsel.site",
+      "Access-Control-Allow-Origin": allowedOrigins.has(origin)
+        ? origin
+        : "https://air.pasangwifikalsel.site",
       "Access-Control-Allow-Methods": "GET, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
       "Content-Type": "application/json; charset=utf-8",
@@ -20,29 +22,46 @@ export default {
       return new Response(null, { status: 204, headers: corsHeaders });
     }
 
+    if (request.method !== "GET") {
+      return new Response(
+        JSON.stringify({ ok: false, message: "Method tidak diizinkan." }),
+        { status: 405, headers: corsHeaders }
+      );
+    }
+
     if (url.pathname !== "/api/cek-fwa") {
-      return new Response(JSON.stringify({ ok: false, message: "Endpoint tidak ditemukan." }), {
-        status: 404,
-        headers: corsHeaders,
-      });
+      return new Response(
+        JSON.stringify({ ok: false, message: "Endpoint tidak ditemukan." }),
+        { status: 404, headers: corsHeaders }
+      );
     }
 
     // 2. Validasi koordinat input
     const lat = Number.parseFloat(url.searchParams.get("lat") ?? "");
-    const lng = Number.parseFloat(url.searchParams.get("lng") ?? url.searchParams.get("lon") ?? "");
+    const lng = Number.parseFloat(
+      url.searchParams.get("lng") ?? url.searchParams.get("lon") ?? ""
+    );
 
-    if (!Number.isFinite(lat) || !Number.isFinite(lng) || lat < -90 || lat > 90 || lng < -180 || lng > 180) {
-      return new Response(JSON.stringify({ ok: false, message: "Koordinat tidak valid." }), {
-        status: 400,
-        headers: corsHeaders,
-      });
+    if (
+      !Number.isFinite(lat) ||
+      !Number.isFinite(lng) ||
+      lat < -90 ||
+      lat > 90 ||
+      lng < -180 ||
+      lng > 180
+    ) {
+      return new Response(
+        JSON.stringify({ ok: false, message: "Koordinat tidak valid." }),
+        { status: 400, headers: corsHeaders }
+      );
     }
 
     // 3. Cache edge per ~110m (3 desimal) untuk mengurangi beban baca KV/R2
-    const cacheUrl = new URL(request.url);
+    const cacheUrl = new URL(url.origin + url.pathname);
     cacheUrl.searchParams.set("lat", lat.toFixed(3));
     cacheUrl.searchParams.set("lng", lng.toFixed(3));
     const cacheKey = new Request(cacheUrl.toString(), { method: "GET" });
+
     const cached = await caches.default.match(cacheKey);
     if (cached) {
       const h = new Headers(cached.headers);
@@ -56,7 +75,10 @@ export default {
       const sites = await loadPrivateSites(env);
       if (!Array.isArray(sites) || sites.length === 0) {
         return new Response(
-          JSON.stringify({ ok: false, message: "Data cakupan belum tersedia. Perlu cek manual admin." }),
+          JSON.stringify({
+            ok: false,
+            message: "Data cakupan belum tersedia. Perlu cek manual admin.",
+          }),
           { status: 503, headers: corsHeaders }
         );
       }
@@ -67,30 +89,41 @@ export default {
       let nearestRing2 = 1000;
 
       for (const s of sites) {
-        if (typeof s.lat !== "number" || typeof s.lon !== "number") continue;
+        if (!s || typeof s.lat !== "number" || typeof s.lon !== "number") {
+          continue;
+        }
         const d = haversineMeters(lat, lng, s.lat, s.lon);
         if (d < minDist) {
           minDist = d;
-          nearestRing1 = Number.isFinite(s.ring1_m) ? s.ring1_m : 650;
-          nearestRing2 = Number.isFinite(s.ring2_m) ? s.ring2_m : 1000;
+          nearestRing1 =
+            typeof s.ring1_m === "number" && Number.isFinite(s.ring1_m)
+              ? s.ring1_m
+              : 650;
+          nearestRing2 =
+            typeof s.ring2_m === "number" && Number.isFinite(s.ring2_m)
+              ? s.ring2_m
+              : 1000;
         }
       }
 
       let covered = false;
       let ring = "Di Luar Radius Utama";
-      let note = "Titik berada di luar radius utama; silakan verifikasi manual ke admin.";
+      let note =
+        "Titik berada di luar radius utama; silakan verifikasi manual ke admin.";
 
       if (minDist <= nearestRing1) {
         covered = true;
         ring = "Ring 1 (≤ 650 m)";
-        note = "Berada di area sinyal optimal. Konfirmasi ketersediaan slot via WhatsApp.";
+        note =
+          "Berada di area sinyal optimal. Konfirmasi ketersediaan slot via WhatsApp.";
       } else if (minDist <= nearestRing2) {
         covered = true;
         ring = "Ring 2 (≤ 1 km)";
-        note = "Berada di area jangkauan lanjutan; disarankan verifikasi titik oleh tim lapangan.";
+        note =
+          "Berada di area jangkauan lanjutan; disarankan verifikasi titik oleh tim lapangan.";
       }
 
-      // Samarkan jarak ke kelipatan 100m agar sulit melakukan trilateration posisi BTS
+      // Samarkan jarak ke kelipatan 100m agar sulit melakukan trilateration
       const distanceBucket = Number.isFinite(minDist)
         ? `~${Math.max(100, Math.round(minDist / 100) * 100)} m`
         : null;
@@ -116,7 +149,10 @@ export default {
       return res;
     } catch {
       return new Response(
-        JSON.stringify({ ok: false, message: "Gagal memproses pengecekan otomatis." }),
+        JSON.stringify({
+          ok: false,
+          message: "Gagal memproses pengecekan otomatis.",
+        }),
         { status: 500, headers: corsHeaders }
       );
     }
@@ -131,7 +167,7 @@ async function loadPrivateSites(env) {
     if (raw && Array.isArray(raw.sites)) return raw.sites;
   }
 
-  // Prioritas 2: Cloudflare R2 private bucket binding `FWA_BUCKET` dengan object `bts/sites.json`
+  // Prioritas 2: Cloudflare R2 private bucket binding `FWA_BUCKET`
   if (env.FWA_BUCKET) {
     const obj = await env.FWA_BUCKET.get("bts/sites.json");
     if (obj) {
