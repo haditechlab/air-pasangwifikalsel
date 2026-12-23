@@ -46,7 +46,7 @@
 
       <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-air-mint/90">
         <a href="#keunggulan" class="hover:text-air-cyan transition">Keunggulan</a>
-        <a href="#paket" class="hover:text-air-cyan transition">Paket & Harga</a>
+        <a href="#paket" class="hover:text-air-cyan transition">Paket &amp; Harga</a>
         <a href="#cek-lokasi" class="hover:text-air-cyan transition">Cek Jangkauan</a>
         <a href="#faq" class="hover:text-air-cyan transition">FAQ</a>
       </nav>
@@ -329,245 +329,25 @@
     const SERVICE_AREAS = {
       "Kota Banjarmasin": {
         "Banjarmasin Selatan": ["Area Pemurus & Sekitarnya"],
-        "Banjarmasin Utara": ["Area Sungai Andai & Sekitarnya"]
+        "Banjarmasin Tengah": ["Area Pusat Kota & Sekitarnya"],
+        "Banjarmasin Timur": ["Area Kuripan / Benua Anyar & Sekitarnya"],
+        "Banjarmasin Utara": ["Area Sungai Andai / Pangeran & Sekitarnya"]
       },
       "Kota Banjarbaru": {
-        "Landasan Ulin": ["Area Syamsudin Noor & Sekitarnya"]
+        "Banjarbaru Selatan": ["Area Guntung Paikat / Loktabat & Sekitarnya"],
+        "Banjarbaru Utara": ["Area Loktabat Utara & Sekitarnya"],
+        "Cempaka": ["Area Cempaka & Sekitarnya"],
+        "Landasan Ulin": ["Area Syamsudin Noor / Guntung Manggis & Sekitarnya"],
+        "Liang Anggang": ["Area Landasan Ulin Barat/Utara & Sekitarnya"]
       },
       "Kab. Banjar": {
-        "Martapura": ["Area Martapura & Sekitarnya"],
-        "Gambut": ["Area Gambut & Sekitarnya"]
+        "Aluh-Aluh": ["Area Aluh-Aluh & Sekitarnya"],
+        "Astambul": ["Area Astambul & Sekitarnya"],
+        "Gambut": ["Area Gambut & Sekitarnya"],
+        "Karang Intan": ["Area Karang Intan & Sekitarnya"],
+        "Kertak Hanyar": ["Area Kertak Hanyar & Sekitarnya"],
+        "Martapura": ["Area Martapura / Sekumpul & Sekitarnya"],
+        "Sungai Tabuk": ["Area Sungai Tabuk / Sungai Lulut & Sekitarnya"]
       },
       "Kab. Barito Kuala": {
-        "Alalak": ["Area Handil Bakti & Sekitarnya"]
-      }
-    };
-
-    function setModemMode(mode) {
-      modemMode = mode;
-      const b = document.getElementById("btnModeBeli");
-      const r = document.getElementById("btnModeRental");
-      if (mode === "beli") {
-        b.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-air-teal text-white shadow transition cursor-pointer";
-        r.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold text-air-teal hover:bg-white/60 transition cursor-pointer";
-      } else {
-        r.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-air-cyan text-air-dark shadow transition cursor-pointer";
-        b.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold text-air-teal hover:bg-white/60 transition cursor-pointer";
-      }
-      renderPackages();
-    }
-
-    function renderPackages() {
-      const grid = document.getElementById("packagesGrid");
-      if (!grid) return;
-
-      grid.innerHTML = PACKAGES.map(pkg => {
-        const price = modemMode === "beli" ? pkg.beliPrice : pkg.rentalPrice;
-        const ppn = modemMode === "beli" ? pkg.beliPPN : pkg.rentalPPN;
-        const modeLabel = modemMode === "beli" ? "Beli Modem" : "Rental Modem";
-        const waText = encodeURIComponent(`Halo, saya mau daftar *${pkg.name}* (${modeLabel}) - Rp ${price}/30 hari (inc. PPN Rp ${ppn}). Mohon cek jangkauan lokasi saya.`);
-
-        return `
-          <div class="relative rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all ${
-            pkg.popular
-              ? "bg-air-teal text-white border-2 border-air-lime shadow-2xl md:-translate-y-2"
-              : "bg-white text-air-dark border border-air-cyan/25 shadow-md"
-          }">
-            ${pkg.badge ? `
-              <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full text-[11px] font-black uppercase tracking-wider shadow ${
-                pkg.popular ? "bg-air-lime text-air-dark" : "bg-air-purple text-white"
-              }">${pkg.badge}</div>
-            ` : ""}
-
-            <div>
-              <h3 class="text-2xl font-black mb-1">${pkg.name}</h3>
-              <p class="text-xs sm:text-sm mb-4 ${pkg.popular ? "text-air-mint/80" : "text-slate-600"}">${pkg.desc}</p>
-
-              <div class="mb-5 pb-5 border-b ${pkg.popular ? "border-white/20" : "border-slate-100"}">
-                <div class="flex flex-wrap items-center gap-2 mb-3">
-                  <span class="inline-flex items-baseline gap-1 px-2.5 py-1 rounded-lg text-xs font-extrabold ${
-                    pkg.popular ? "bg-air-cyan text-air-dark" : "bg-air-mint text-air-teal"
-                  }">${pkg.speed}</span>
-                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-white text-air-pink border border-air-pink/25 shadow-sm">
-                    ${pkg.vidioBadge}
-                  </span>
-                </div>
-
-                <div class="flex items-baseline gap-1">
-                  <span class="text-sm font-bold">Rp</span>
-                  <span class="text-3xl sm:text-4xl font-black tracking-tight">${price}</span>
-                  <span class="text-xs font-medium opacity-80">/ 30 hari*</span>
-                </div>
-                <div class="text-xs mt-1 font-semibold ${pkg.popular ? "text-air-lime" : "text-air-teal"}">
-                  Inc. PPN 11%: Rp ${ppn} • ${modeLabel}
-                </div>
-              </div>
-
-              <ul class="space-y-3 mb-7">
-                ${pkg.features.map(feat => `
-                  <li class="flex items-start gap-2.5 text-sm">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0 mt-0.5 ${pkg.popular ? "text-air-lime" : "text-air-cyan"}"></i>
-                    <span class="inline-flex flex-wrap items-center gap-1 ${pkg.popular ? "text-air-mint" : "text-slate-700"}">${feat}</span>
-                  </li>
-                `).join("")}
-              </ul>
-            </div>
-
-            <a href="https://wa.me/${WA_PHONE}?text=${waText}" target="_blank" rel="noopener noreferrer"
-              class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl font-extrabold text-sm transition shadow ${
-                pkg.popular
-                  ? "bg-air-lime hover:brightness-95 text-air-dark"
-                  : "bg-air-teal hover:bg-air-dark text-white"
-              }">
-              <span>Pilih ${pkg.name}</span>
-              <i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </a>
-          </div>
-        `;
-      }).join("");
-
-      if (window.lucide) lucide.createIcons();
-    }
-
-    function initManualFilter() {
-      const kabSel = document.getElementById("filterKab");
-      const kecSel = document.getElementById("filterKec");
-      const areaSel = document.getElementById("filterArea");
-      if (!kabSel || !kecSel || !areaSel) return;
-
-      Object.keys(SERVICE_AREAS).sort().forEach(k => {
-        const opt = document.createElement("option");
-        opt.value = k;
-        opt.textContent = k;
-        kabSel.appendChild(opt);
-      });
-
-      kabSel.addEventListener("change", () => {
-        kecSel.innerHTML = `<option value="">-- Pilih Kecamatan --</option>`;
-        areaSel.innerHTML = `<option value="">-- Pilih Area / Cluster --</option>`;
-        areaSel.disabled = true;
-        if (!kabSel.value) {
-          kecSel.disabled = true;
-          return;
-        }
-        Object.keys(SERVICE_AREAS[kabSel.value] || {}).sort().forEach(kc => {
-          const opt = document.createElement("option");
-          opt.value = kc;
-          opt.textContent = kc;
-          kecSel.appendChild(opt);
-        });
-        kecSel.disabled = false;
-      });
-
-      kecSel.addEventListener("change", () => {
-        areaSel.innerHTML = `<option value="">-- Pilih Area / Cluster --</option>`;
-        if (!kecSel.value) {
-          areaSel.disabled = true;
-          return;
-        }
-        (SERVICE_AREAS[kabSel.value]?.[kecSel.value] || []).forEach(ar => {
-          const opt = document.createElement("option");
-          opt.value = ar;
-          opt.textContent = ar;
-          areaSel.appendChild(opt);
-        });
-        areaSel.disabled = false;
-      });
-    }
-
-    function sendManualToWA() {
-      const kab = document.getElementById("filterKab").value || "Belum dipilih";
-      const kec = document.getElementById("filterKec").value || "Belum dipilih";
-      const area = document.getElementById("filterArea").value || "Belum dipilih";
-      const msg = `Halo, saya mau cek pemasangan *MyRepublic Air* di:\n• Kab/Kota: ${kab}\n• Kecamatan: ${kec}\n• Area: ${area}`;
-      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
-    }
-
-    function useMyGPS() {
-      const res = document.getElementById("coordResult");
-      if (!navigator.geolocation) {
-        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-800";
-        res.textContent = "Browser tidak mendukung GPS. Silakan masukkan koordinat secara manual.";
-        return;
-      }
-      navigator.geolocation.getCurrentPosition(
-        pos => {
-          document.getElementById("inputLat").value = pos.coords.latitude.toFixed(6);
-          document.getElementById("inputLon").value = pos.coords.longitude.toFixed(6);
-          checkCoordinateCoverage();
-        },
-        () => {
-          res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-800";
-          res.textContent = "Izin lokasi ditolak. Silakan isi Latitude & Longitude secara manual.";
-        }
-      );
-    }
-
-    async function checkCoordinateCoverage() {
-      const lat = parseFloat(document.getElementById("inputLat").value);
-      const lon = parseFloat(document.getElementById("inputLon").value);
-      const res = document.getElementById("coordResult");
-
-      if (Number.isNaN(lat) || Number.isNaN(lon)) {
-        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-800";
-        res.textContent = "Masukkan angka Latitude dan Longitude yang valid terlebih dahulu.";
-        return;
-      }
-
-      res.className = "rounded-xl p-4 text-xs sm:text-sm border border-slate-200 bg-slate-50 text-slate-700";
-      res.textContent = "Sedang mengecek jangkauan...";
-
-      try {
-        const resp = await fetch(`${FWA_CHECK_ENDPOINT}?lat=${encodeURIComponent(lat)}&lng=${encodeURIComponent(lon)}`);
-        const data = await resp.json();
-
-        if (!resp.ok || !data.ok) {
-          const waFallback = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(
-            `Halo, saya mau cek manual MyRepublic Air di koordinat [${lat}, ${lon}].`
-          )}`;
-          res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-900";
-          res.innerHTML = `
-            <div class="font-extrabold">Perlu Verifikasi Manual Admin</div>
-            <div class="mt-1">${data.message || "Pengecekan otomatis belum aktif atau di luar radius data."}</div>
-            <a href="${waFallback}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 font-bold underline">
-              Kirim Koordinat ke WhatsApp →
-            </a>
-          `;
-          return;
-        }
-
-        const status = data.ring || (data.covered ? "Terjangkau" : "Perlu Cek Manual");
-        const waMsg = encodeURIComponent(
-          `Halo, saya mau pasang MyRepublic Air di koordinat [${lat}, ${lon}] (Status: ${status}).`
-        );
-        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-emerald-300 bg-emerald-50 text-emerald-900";
-        res.innerHTML = `
-          <div class="font-extrabold">${status}</div>
-          <div class="mt-1">${data.note || "Titik akan dikonfirmasi oleh tim lapangan."}</div>
-          <a href="https://wa.me/${WA_PHONE}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 font-bold underline">
-            Kirim Hasil Cek ke WhatsApp →
-          </a>
-        `;
-      } catch {
-        const waFallback = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(
-          `Halo, saya mau cek manual MyRepublic Air di koordinat [${lat}, ${lon}].`
-        )}`;
-        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-slate-300 bg-slate-50 text-slate-800";
-        res.innerHTML = `
-          <div class="font-extrabold">Layanan Cek Belum Aktif</div>
-          <div class="mt-1">Silakan kirim koordinat langsung ke admin WhatsApp untuk dicek.</div>
-          <a href="${waFallback}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 font-bold underline">
-            Kirim Koordinat ke WhatsApp →
-          </a>
-        `;
-      }
-    }
-
-    document.addEventListener("DOMContentLoaded", () => {
-      renderPackages();
-      initManualFilter();
-      if (window.lucide) lucide.createIcons();
-    });
-  </script>
-</body>
-</html>
+        "Alalak": ["Area Handil Bakti / Semangat Karya & Sekitarnya"],
