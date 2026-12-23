@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyRepublic Air Kalsel — Internet Rumah True 5G FWA Tanpa Batas Kuota</title>
+  <meta name="description" content="Pasang MyRepublic Air (True 5G FWA) di Kalimantan Selatan. Kecepatan hingga 100 Mbps Truly Unlimited mulai Rp 100.000/30 hari*, gratis Vidio Starter/Basic/Platinum." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            'air-teal': '#002B30',
+            'air-dark': '#021518',
+            'air-cyan': '#00D2D4',
+            'air-lime': '#2EE500',
+            'air-purple': '#8C22D3',
+            'air-pink': '#FF2662',
+            'air-mint': '#E4F9F6'
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-air-mint/40 text-air-dark font-sans antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-air-teal/95 backdrop-blur-md border-b border-air-cyan/20 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-air-purple flex items-center justify-center shadow-md">
+          <i data-lucide="wifi" class="w-5 h-5 text-white"></i>
+        </div>
+        <div class="leading-tight">
+          <div class="font-extrabold text-base tracking-tight">MyRepublic <span class="text-air-cyan">Air</span></div>
+          <div class="text-[10px] text-air-mint/80 font-medium">5G FWA Kalimantan Selatan</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-air-mint/90">
+        <a href="#keunggulan" class="hover:text-air-cyan transition">Keunggulan</a>
+        <a href="#paket" class="hover:text-air-cyan transition">Paket & Harga</a>
+        <a href="#cek-lokasi" class="hover:text-air-cyan transition">Cek Jangkauan</a>
+        <a href="#faq" class="hover:text-air-cyan transition">FAQ</a>
+      </nav>
+
+      <a href="#cek-lokasi" class="inline-flex items-center gap-1.5 bg-air-lime hover:brightness-95 text-air-dark font-extrabold text-xs sm:text-sm px-4 py-2 rounded-full shadow transition whitespace-nowrap">
+        <i data-lucide="map-pin" class="w-4 h-4"></i>
+        <span>Cek Area</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-air-dark via-air-teal to-[#00444C] text-white py-14 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto text-center relative z-10">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-air-cyan/30 text-air-cyan text-xs sm:text-sm font-bold shadow-sm mb-6">
+        <span class="w-2 h-2 rounded-full bg-air-lime animate-pulse"></span>
+        <span>MyRepublic Air • 5G FWA Kalsel</span>
+        <span class="inline-flex items-center gap-1.5 bg-white text-air-pink text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full shadow-sm">
+          Promo
+          <svg class="h-3.5 w-auto inline-block" viewBox="0 0 88 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Vidio">
+            <text x="0" y="21" fill="#FF2662" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">vidio</text>
+          </svg>
+        </span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight max-w-4xl mx-auto">
+        Internet Rumah Keluarga <span class="text-air-cyan">True 5G FWA</span> Tanpa Batas Kuota
+      </h1>
+      <p class="mt-5 text-sm sm:text-lg text-air-mint/85 max-w-2xl mx-auto leading-relaxed">
+        Kecepatan hingga <strong class="text-white">100 Mbps</strong> (Fiber Quality), <em>Truly Unlimited</em> tanpa FUP. Mulai dari <strong class="text-air-lime">Rp 100.000 / 30 hari*</strong> sudah termasuk bonus hiburan Vidio!
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <a href="#paket" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-air-lime hover:brightness-95 text-air-dark font-extrabold text-sm sm:text-base px-7 py-3.5 rounded-full shadow-lg transition">
+          <i data-lucide="zap" class="w-4 h-4"></i>
+          <span>Lihat Daftar Paket</span>
+        </a>
+        <a href="#cek-lokasi" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-air-cyan/40 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition">
+          <i data-lucide="crosshair" class="w-4 h-4 text-air-cyan"></i>
+          <span>Cek Lokasi BTS FWA</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan Section -->
+  <section id="keunggulan" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-3xl p-6 border border-air-cyan/25 shadow-sm">
+        <div class="w-11 h-11 rounded-2xl bg-air-mint text-air-teal flex items-center justify-center mb-4">
+          <i data-lucide="infinity" class="w-6 h-6"></i>
+        </div>
+        <h2 class="text-lg font-extrabold text-air-teal">Truly Unlimited Tanpa Kuota</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Bebas streaming, belajar online, dan WFH sepanjang bulan tanpa khawatir FUP atau kuota habis.</p>
+      </div>
+      <div class="bg-white rounded-3xl p-6 border border-air-cyan/25 shadow-sm">
+        <div class="w-11 h-11 rounded-2xl bg-air-mint text-air-teal flex items-center justify-center mb-4">
+          <i data-lucide="radio-tower" class="w-6 h-6"></i>
+        </div>
+        <h2 class="text-lg font-extrabold text-air-teal">True 5G FWA (Fiber Quality)</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Koneksi stabil 24 jam dengan latensi rendah tanpa perlu tarik kabel panjang dari tiang.</p>
+      </div>
+      <div class="bg-white rounded-3xl p-6 border border-air-pink/25 shadow-sm">
+        <div class="w-11 h-11 rounded-2xl bg-air-pink/10 text-air-pink flex items-center justify-center mb-4">
+          <i data-lucide="tv" class="w-6 h-6"></i>
+        </div>
+        <h2 class="text-lg font-extrabold text-air-teal">Bonus Hiburan Resmi</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Setiap paket dilengkapi langganan gratis Vidio Starter, Basic, atau Platinum hingga 61 tayangan.</p>
+        <div class="mt-3 flex flex-wrap gap-2 text-xs font-bold text-air-teal">
+          <span class="bg-air-mint px-3 py-1 rounded-lg border border-air-cyan/40">Latensi Rendah</span>
+          <span class="bg-air-mint px-3 py-1 rounded-lg border border-air-cyan/40">Stabil 24 Jam</span>
+          <span class="inline-flex items-center gap-1.5 bg-white px-3 py-1 rounded-lg border border-air-pink/40 text-air-pink shadow-sm">
+            Bonus
+            <svg class="h-3.5 w-auto inline-block" viewBox="0 0 88 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Vidio">
+              <text x="0" y="21" fill="#FF2662" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">vidio</text>
+            </svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daftar Paket Section -->
+  <section id="paket" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-8">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-air-teal text-air-cyan text-xs font-bold uppercase tracking-wider mb-3">Daftar Harga Resmi</span>
+      <h2 class="text-2xl sm:text-4xl font-black text-air-teal">Pilih Paket MyRepublic Air</h2>
+      <p class="mt-2 text-sm text-slate-600">Semua harga berlaku per 30 hari. Pilih skema perangkat modem sesuai kebutuhan Anda.</p>
+
+      <div class="mt-6 inline-flex items-center p-1.5 rounded-full bg-air-teal/10 border border-air-teal/20">
+        <button id="btnModeBeli" type="button" onclick="setModemMode('beli')" class="px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-air-teal text-white shadow transition cursor-pointer">
+          Beli Modem
+        </button>
+        <button id="btnModeRental" type="button" onclick="setModemMode('rental')" class="px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold text-air-teal hover:bg-white/60 transition cursor-pointer">
+          Rental Modem
+        </button>
+      </div>
+    </div>
+
+    <div id="packagesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch"></div>
+
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="bg-white rounded-2xl p-5 border border-air-cyan/30 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-xl bg-air-lime/20 text-air-dark flex items-center justify-center shrink-0">
+          <i data-lucide="router" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 class="font-extrabold text-air-teal text-sm sm:text-base">Skema Beli Modem</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">Harga modem <strong>Rp 850.000*</strong> (termasuk PPN 11%: <strong>Rp 943.500</strong>). Perangkat menjadi hak milik &amp; cicilan bulanan lebih hemat.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-5 border border-air-cyan/30 flex items-start gap-4">
+        <div class="w-10 h-10 rounded-xl bg-air-cyan/20 text-air-teal flex items-center justify-center shrink-0">
+          <i data-lucide="shield-check" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 class="font-extrabold text-air-teal text-sm sm:text-base">Skema Rental Modem (Sewa)</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1"><strong>Promo Bebas Biaya Deposit</strong> dari harga normal <strong>Rp 200.000*</strong> (termasuk PPN 11%: <strong>Rp 222.000</strong>).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cek Lokasi BTS FWA -->
+  <section id="cek-lokasi" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+    <div class="bg-white rounded-3xl shadow-xl border border-air-cyan/25 overflow-hidden">
+      <div class="bg-air-teal text-white p-6 sm:p-8 text-center">
+        <span class="inline-block px-3 py-1 rounded-full bg-air-cyan/20 text-air-cyan text-xs font-bold uppercase tracking-wider mb-2">Coverage FWA Kalsel</span>
+        <h2 class="text-2xl sm:text-3xl font-black">Cek Jangkauan BTS FWA Terdekat</h2>
+        <p class="text-xs sm:text-sm text-air-mint/80 mt-2">Pilih filter wilayah manual atau gunakan titik koordinat GPS untuk pengecekan radius Ring 1 &amp; Ring 2.</p>
+      </div>
+
+      <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Filter Manual -->
+        <div class="space-y-4">
+          <h3 class="font-extrabold text-air-teal flex items-center gap-2">
+            <i data-lucide="list-filter" class="w-4 h-4 text-air-cyan"></i>
+            Filter Wilayah Manual
+          </h3>
+          <div>
+            <label for="filterKab" class="block text-xs font-bold text-slate-700 mb-1">Kabupaten / Kota</label>
+            <select id="filterKab" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-air-cyan">
+              <option value="">-- Pilih Kabupaten / Kota --</option>
+            </select>
+          </div>
+          <div>
+            <label for="filterKec" class="block text-xs font-bold text-slate-700 mb-1">Kecamatan</label>
+            <select id="filterKec" disabled class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-air-cyan">
+              <option value="">-- Pilih Kecamatan --</option>
+            </select>
+          </div>
+          <div>
+            <label for="filterArea" class="block text-xs font-bold text-slate-700 mb-1">Area / Cluster Layanan</label>
+            <select id="filterArea" disabled class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-slate-50 disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-air-cyan">
+              <option value="">-- Pilih Area / Cluster --</option>
+            </select>
+          </div>
+          <button type="button" onclick="sendManualToWA()" class="w-full inline-flex items-center justify-center gap-2 bg-air-lime hover:brightness-95 text-air-dark font-extrabold text-sm py-3 rounded-xl shadow transition cursor-pointer">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Daftar / Tanya via WhatsApp</span>
+          </button>
+        </div>
+
+        <!-- Cek Koordinat GPS -->
+        <div class="space-y-4 border-t lg:border-t-0 lg:border-l border-slate-200 pt-6 lg:pt-0 lg:pl-8">
+          <h3 class="font-extrabold text-air-teal flex items-center gap-2">
+            <i data-lucide="crosshair" class="w-4 h-4 text-air-pink"></i>
+            Cek Titik Koordinat / GPS
+          </h3>
+          <button type="button" onclick="useMyGPS()" class="w-full inline-flex items-center justify-center gap-2 bg-air-teal hover:bg-air-dark text-white font-bold text-xs sm:text-sm py-2.5 rounded-xl transition cursor-pointer">
+            <i data-lucide="locate-fixed" class="w-4 h-4 text-air-cyan"></i>
+            <span>Gunakan Lokasi Saya (GPS)</span>
+          </button>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="inputLat" class="block text-xs font-bold text-slate-700 mb-1">Latitude</label>
+              <input id="inputLat" type="text" placeholder="-3.3194" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-air-cyan" />
+            </div>
+            <div>
+              <label for="inputLon" class="block text-xs font-bold text-slate-700 mb-1">Longitude</label>
+              <input id="inputLon" type="text" placeholder="114.5908" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-air-cyan" />
+            </div>
+          </div>
+          <button type="button" onclick="checkCoordinateCoverage()" class="w-full inline-flex items-center justify-center gap-2 bg-air-cyan hover:brightness-95 text-air-dark font-extrabold text-sm py-3 rounded-xl shadow transition cursor-pointer">
+            <i data-lucide="search" class="w-4 h-4"></i>
+            <span>Cek Jangkauan Otomatis</span>
+          </button>
+          <div id="coordResult" class="hidden rounded-xl p-4 text-xs sm:text-sm border"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-10 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+    <h2 class="text-2xl sm:text-3xl font-black text-air-teal text-center mb-6">Pertanyaan Umum (FAQ)</h2>
+    <div class="space-y-3">
+      <details class="bg-white rounded-2xl border border-air-cyan/20 p-5 shadow-sm">
+        <summary class="font-bold text-air-teal cursor-pointer">Apakah harga sudah termasuk PPN 11%?</summary>
+        <p class="mt-2 text-sm text-slate-600">Harga dasar mulai Rp 100.000/30 hari belum termasuk PPN 11%. Pada kartu paket di atas kami sudah menampilkan keduanya: harga dasar dan harga akhir termasuk PPN 11%.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-air-cyan/20 p-5 shadow-sm">
+        <summary class="font-bold text-air-teal cursor-pointer">Apa beda Ring 1 dan Ring 2 pada FWA?</summary>
+        <p class="mt-2 text-sm text-slate-600">Ring 1 mencakup radius optimal dari titik FWA, sedangkan Ring 2 berada pada jangkauan lanjutan dan tetap direkomendasikan untuk diverifikasi tim lapangan.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-12 bg-air-dark text-air-mint/70 py-8 px-4 text-center text-xs">
+    <p class="font-semibold text-white">MyRepublic Air Kalsel • air.pasangwifikalsel.site</p>
+    <p class="mt-1">Semua harga berlaku per 30 hari. Syarat dan ketentuan berlaku.</p>
+  </footer>
+
+  <script>
+    const WA_PHONE = "6281347536097";
+    const FWA_CHECK_ENDPOINT = "/api/cek-fwa";
+    let modemMode = "beli";
+
+    const VIDIO_LOGO_BADGE = `<svg class="h-3.5 w-auto inline-block -mt-0.5" viewBox="0 0 88 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Vidio"><text x="0" y="21" fill="#FF2662" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">vidio</text></svg>`;
+
+    const PACKAGES = [
+      {
+        name: "Air100 Hemat",
+        speed: "Hingga 100 Mbps",
+        beliPrice: "100.000",
+        beliPPN: "111.000",
+        rentalPrice: "115.000",
+        rentalPPN: "127.650",
+        vidioBadge: `Gratis ${VIDIO_LOGO_BADGE} Starter`,
+        badge: "",
+        popular: false,
+        desc: "Solusi internet kencang & hemat untuk rumah atau kos.",
+        features: [
+          "Truly Unlimited Tanpa Kuota",
+          "True 5G FWA (Fiber Quality)",
+          `Gratis ${VIDIO_LOGO_BADGE} Starter (27 Tayangan)`,
+          "Support Teknisi Lokal Kalsel"
+        ]
+      },
+      {
+        name: "Air100 Keluarga",
+        speed: "Hingga 100 Mbps",
+        beliPrice: "120.000",
+        beliPPN: "133.200",
+        rentalPrice: "135.000",
+        rentalPPN: "149.850",
+        vidioBadge: `Gratis ${VIDIO_LOGO_BADGE} Basic`,
+        badge: "Paling Laris",
+        popular: true,
+        desc: "Pilihan favorit keluarga untuk streaming, belajar & WFH.",
+        features: [
+          "Truly Unlimited Tanpa Kuota",
+          "True 5G FWA (Fiber Quality)",
+          `Gratis ${VIDIO_LOGO_BADGE} Basic (44 Tayangan)`,
+          "Prioritas Support Teknisi"
+        ]
+      },
+      {
+        name: "Air100 Prima",
+        speed: "Hingga 100 Mbps",
+        beliPrice: "130.000",
+        beliPPN: "144.300",
+        rentalPrice: "145.000",
+        rentalPPN: "160.950",
+        vidioBadge: `Gratis ${VIDIO_LOGO_BADGE} Platinum`,
+        badge: "Hiburan Lengkap",
+        popular: false,
+        desc: "Nikmati internet ngebut dengan paket hiburan terlengkap.",
+        features: [
+          "Truly Unlimited Tanpa Kuota",
+          "True 5G FWA (Fiber Quality)",
+          `Gratis ${VIDIO_LOGO_BADGE} Platinum (61 Tayangan)`,
+          "Penanganan Gangguan Cepat"
+        ]
+      }
+    ];
+
+    // Label wilayah umum saja (tanpa koordinat, tanpa poligon, tanpa kode site)
+    const SERVICE_AREAS = {
+      "Kota Banjarmasin": {
+        "Banjarmasin Selatan": ["Area Pemurus & Sekitarnya"],
+        "Banjarmasin Utara": ["Area Sungai Andai & Sekitarnya"]
+      },
+      "Kota Banjarbaru": {
+        "Landasan Ulin": ["Area Syamsudin Noor & Sekitarnya"]
+      },
+      "Kab. Banjar": {
+        "Martapura": ["Area Martapura & Sekitarnya"],
+        "Gambut": ["Area Gambut & Sekitarnya"]
+      },
+      "Kab. Barito Kuala": {
+        "Alalak": ["Area Handil Bakti & Sekitarnya"]
+      }
+    };
+
+    function setModemMode(mode) {
+      modemMode = mode;
+      const b = document.getElementById("btnModeBeli");
+      const r = document.getElementById("btnModeRental");
+      if (mode === "beli") {
+        b.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-air-teal text-white shadow transition cursor-pointer";
+        r.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold text-air-teal hover:bg-white/60 transition cursor-pointer";
+      } else {
+        r.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold bg-air-cyan text-air-dark shadow transition cursor-pointer";
+        b.className = "px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold text-air-teal hover:bg-white/60 transition cursor-pointer";
+      }
+      renderPackages();
+    }
+
+    function renderPackages() {
+      const grid = document.getElementById("packagesGrid");
+      if (!grid) return;
+
+      grid.innerHTML = PACKAGES.map(pkg => {
+        const price = modemMode === "beli" ? pkg.beliPrice : pkg.rentalPrice;
+        const ppn = modemMode === "beli" ? pkg.beliPPN : pkg.rentalPPN;
+        const modeLabel = modemMode === "beli" ? "Beli Modem" : "Rental Modem";
+        const waText = encodeURIComponent(`Halo, saya mau daftar *${pkg.name}* (${modeLabel}) - Rp ${price}/30 hari (inc. PPN Rp ${ppn}). Mohon cek jangkauan lokasi saya.`);
+
+        return `
+          <div class="relative rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all ${
+            pkg.popular
+              ? "bg-air-teal text-white border-2 border-air-lime shadow-2xl md:-translate-y-2"
+              : "bg-white text-air-dark border border-air-cyan/25 shadow-md"
+          }">
+            ${pkg.badge ? `
+              <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full text-[11px] font-black uppercase tracking-wider shadow ${
+                pkg.popular ? "bg-air-lime text-air-dark" : "bg-air-purple text-white"
+              }">${pkg.badge}</div>
+            ` : ""}
+
+            <div>
+              <h3 class="text-2xl font-black mb-1">${pkg.name}</h3>
+              <p class="text-xs sm:text-sm mb-4 ${pkg.popular ? "text-air-mint/80" : "text-slate-600"}">${pkg.desc}</p>
+
+              <div class="mb-5 pb-5 border-b ${pkg.popular ? "border-white/20" : "border-slate-100"}">
+                <div class="flex flex-wrap items-center gap-2 mb-3">
+                  <span class="inline-flex items-baseline gap-1 px-2.5 py-1 rounded-lg text-xs font-extrabold ${
+                    pkg.popular ? "bg-air-cyan text-air-dark" : "bg-air-mint text-air-teal"
+                  }">${pkg.speed}</span>
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-white text-air-pink border border-air-pink/25 shadow-sm">
+                    ${pkg.vidioBadge}
+                  </span>
+                </div>
+
+                <div class="flex items-baseline gap-1">
+                  <span class="text-sm font-bold">Rp</span>
+                  <span class="text-3xl sm:text-4xl font-black tracking-tight">${price}</span>
+                  <span class="text-xs font-medium opacity-80">/ 30 hari*</span>
+                </div>
+                <div class="text-xs mt-1 font-semibold ${pkg.popular ? "text-air-lime" : "text-air-teal"}">
+                  Inc. PPN 11%: Rp ${ppn} • ${modeLabel}
+                </div>
+              </div>
+
+              <ul class="space-y-3 mb-7">
+                ${pkg.features.map(feat => `
+                  <li class="flex items-start gap-2.5 text-sm">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0 mt-0.5 ${pkg.popular ? "text-air-lime" : "text-air-cyan"}"></i>
+                    <span class="inline-flex flex-wrap items-center gap-1 ${pkg.popular ? "text-air-mint" : "text-slate-700"}">${feat}</span>
+                  </li>
+                `).join("")}
+              </ul>
+            </div>
+
+            <a href="https://wa.me/${WA_PHONE}?text=${waText}" target="_blank" rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl font-extrabold text-sm transition shadow ${
+                pkg.popular
+                  ? "bg-air-lime hover:brightness-95 text-air-dark"
+                  : "bg-air-teal hover:bg-air-dark text-white"
+              }">
+              <span>Pilih ${pkg.name}</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        `;
+      }).join("");
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function initManualFilter() {
+      const kabSel = document.getElementById("filterKab");
+      const kecSel = document.getElementById("filterKec");
+      const areaSel = document.getElementById("filterArea");
+      if (!kabSel || !kecSel || !areaSel) return;
+
+      Object.keys(SERVICE_AREAS).sort().forEach(k => {
+        const opt = document.createElement("option");
+        opt.value = k;
+        opt.textContent = k;
+        kabSel.appendChild(opt);
+      });
+
+      kabSel.addEventListener("change", () => {
+        kecSel.innerHTML = `<option value="">-- Pilih Kecamatan --</option>`;
+        areaSel.innerHTML = `<option value="">-- Pilih Area / Cluster --</option>`;
+        areaSel.disabled = true;
+        if (!kabSel.value) {
+          kecSel.disabled = true;
+          return;
+        }
+        Object.keys(SERVICE_AREAS[kabSel.value] || {}).sort().forEach(kc => {
+          const opt = document.createElement("option");
+          opt.value = kc;
+          opt.textContent = kc;
+          kecSel.appendChild(opt);
+        });
+        kecSel.disabled = false;
+      });
+
+      kecSel.addEventListener("change", () => {
+        areaSel.innerHTML = `<option value="">-- Pilih Area / Cluster --</option>`;
+        if (!kecSel.value) {
+          areaSel.disabled = true;
+          return;
+        }
+        (SERVICE_AREAS[kabSel.value]?.[kecSel.value] || []).forEach(ar => {
+          const opt = document.createElement("option");
+          opt.value = ar;
+          opt.textContent = ar;
+          areaSel.appendChild(opt);
+        });
+        areaSel.disabled = false;
+      });
+    }
+
+    function sendManualToWA() {
+      const kab = document.getElementById("filterKab").value || "Belum dipilih";
+      const kec = document.getElementById("filterKec").value || "Belum dipilih";
+      const area = document.getElementById("filterArea").value || "Belum dipilih";
+      const msg = `Halo, saya mau cek pemasangan *MyRepublic Air* di:\n• Kab/Kota: ${kab}\n• Kecamatan: ${kec}\n• Area: ${area}`;
+      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function useMyGPS() {
+      const res = document.getElementById("coordResult");
+      if (!navigator.geolocation) {
+        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-800";
+        res.textContent = "Browser tidak mendukung GPS. Silakan masukkan koordinat secara manual.";
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        pos => {
+          document.getElementById("inputLat").value = pos.coords.latitude.toFixed(6);
+          document.getElementById("inputLon").value = pos.coords.longitude.toFixed(6);
+          checkCoordinateCoverage();
+        },
+        () => {
+          res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-800";
+          res.textContent = "Izin lokasi ditolak. Silakan isi Latitude & Longitude secara manual.";
+        }
+      );
+    }
+
+    async function checkCoordinateCoverage() {
+      const lat = parseFloat(document.getElementById("inputLat").value);
+      const lon = parseFloat(document.getElementById("inputLon").value);
+      const res = document.getElementById("coordResult");
+
+      if (Number.isNaN(lat) || Number.isNaN(lon)) {
+        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-800";
+        res.textContent = "Masukkan angka Latitude dan Longitude yang valid terlebih dahulu.";
+        return;
+      }
+
+      res.className = "rounded-xl p-4 text-xs sm:text-sm border border-slate-200 bg-slate-50 text-slate-700";
+      res.textContent = "Sedang mengecek jangkauan...";
+
+      try {
+        const resp = await fetch(`${FWA_CHECK_ENDPOINT}?lat=${encodeURIComponent(lat)}&lng=${encodeURIComponent(lon)}`);
+        const data = await resp.json();
+
+        if (!resp.ok || !data.ok) {
+          const waFallback = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(
+            `Halo, saya mau cek manual MyRepublic Air di koordinat [${lat}, ${lon}].`
+          )}`;
+          res.className = "rounded-xl p-4 text-xs sm:text-sm border border-amber-300 bg-amber-50 text-amber-900";
+          res.innerHTML = `
+            <div class="font-extrabold">Perlu Verifikasi Manual Admin</div>
+            <div class="mt-1">${data.message || "Pengecekan otomatis belum aktif atau di luar radius data."}</div>
+            <a href="${waFallback}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 font-bold underline">
+              Kirim Koordinat ke WhatsApp →
+            </a>
+          `;
+          return;
+        }
+
+        const status = data.ring || (data.covered ? "Terjangkau" : "Perlu Cek Manual");
+        const waMsg = encodeURIComponent(
+          `Halo, saya mau pasang MyRepublic Air di koordinat [${lat}, ${lon}] (Status: ${status}).`
+        );
+        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-emerald-300 bg-emerald-50 text-emerald-900";
+        res.innerHTML = `
+          <div class="font-extrabold">${status}</div>
+          <div class="mt-1">${data.note || "Titik akan dikonfirmasi oleh tim lapangan."}</div>
+          <a href="https://wa.me/${WA_PHONE}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 font-bold underline">
+            Kirim Hasil Cek ke WhatsApp →
+          </a>
+        `;
+      } catch {
+        const waFallback = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(
+          `Halo, saya mau cek manual MyRepublic Air di koordinat [${lat}, ${lon}].`
+        )}`;
+        res.className = "rounded-xl p-4 text-xs sm:text-sm border border-slate-300 bg-slate-50 text-slate-800";
+        res.innerHTML = `
+          <div class="font-extrabold">Layanan Cek Belum Aktif</div>
+          <div class="mt-1">Silakan kirim koordinat langsung ke admin WhatsApp untuk dicek.</div>
+          <a href="${waFallback}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-1.5 font-bold underline">
+            Kirim Koordinat ke WhatsApp →
+          </a>
+        `;
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderPackages();
+      initManualFilter();
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
