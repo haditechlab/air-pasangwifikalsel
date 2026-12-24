@@ -7,574 +7,570 @@
 <meta name="description" content="MyRepublic Air untuk rumah dan kos belum tercover fiber. Kecepatan hingga 100 Mbps, unlimited tanpa kuota, paket Hemat rental Rp127.650 per 30 hari sudah termasuk PPN. Cek lokasi dulu, gratis.">
 <meta property="og:title" content="MyRepublic Air Kalsel, WiFi Unlimited Tanpa Tarik Kabel">
 <meta property="og:description" content="Paket Hemat rental Rp127.650 per 30 hari sudah termasuk PPN. Cek lokasi rumah atau kos kamu dulu, gratis.">
-<meta property="og:image" content="asset/modem-box.jpg">
+<meta property="og:image" content="asset/modem-box.jpeg">
 <meta property="og:type" content="website">
 <style>
-  :root{
-    --teal:#022e2b;
-    --teal-2:#00444c;
-    --cyan:#00eedb;
-    --lime:#bef264;
-    --mint:#e4f9f6;
-    --ink:#10201e;
-    --muted:#526663;
-    --line:#cfe8e3;
-    --pink:#ff2662;
-    --radius:20px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-    color:var(--ink);
-    background:#f4fbf9;
-    line-height:1.55;
-    padding-bottom:86px;
-  }
-  img{max-width:100%;display:block}
-  a{text-decoration:none;color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-  .logo-vidio{
-    display:inline-block;
-    height:18px;
-    width:auto;
-    vertical-align:-3px;
-    margin:0 2px;
-  }
-  .logo-vidio.small{height:15px;vertical-align:-2px}
+ :root{
+ --teal:#022e2b;
+ --teal-2:#00444c;
+ --cyan:#00eedb;
+ --lime:#bef264;
+ --mint:#e4f9f6;
+ --ink:#10201e;
+ --muted:#526663;
+ --line:#cfe8e3;
+ --pink:#ff2662;
+ --radius:20px;
+ }
+ *{box-sizing:border-box;margin:0;padding:0}
+ html{scroll-behavior:smooth}
+ body{
+ font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+ color:var(--ink);
+ background:#f4fbf9;
+ line-height:1.55;
+ padding-bottom:86px;
+ }
+ img{max-width:100%;display:block}
+ a{text-decoration:none;color:inherit}
+ .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+ .logo-vidio{
+ display:inline-block;
+ height:18px;
+ width:auto;
+ vertical-align:-3px;
+ margin:0 2px;
+ }
+ .logo-vidio.small{height:15px;vertical-align:-2px}
 
-  /* Top bar */
-  .topbar{
-    position:sticky;top:0;z-index:40;
-    background:rgba(2,46,43,.97);
-    color:#fff;
-    border-bottom:1px solid rgba(0,238,219,.25);
-  }
-  .topbar .wrap{
-    min-height:60px;
-    display:flex;align-items:center;justify-content:space-between;gap:12px;
-  }
-  .brand{font-weight:900;letter-spacing:-.02em;line-height:1.1}
-  .brand span{color:var(--cyan)}
-  .brand small{display:block;font-size:11px;font-weight:600;color:#bfe9e2;letter-spacing:0}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    font-weight:800;border-radius:999px;cursor:pointer;border:0;
-    transition:filter .15s ease,transform .15s ease;
-    text-align:center;
-  }
-  .btn:hover{filter:brightness(.96)}
-  .btn:active{transform:scale(.99)}
-  .btn-wa{background:var(--lime);color:var(--teal);padding:10px 18px;font-size:14px;white-space:nowrap}
-  .btn-main{background:var(--lime);color:var(--teal);padding:16px 26px;font-size:17px;width:100%;box-shadow:0 10px 24px rgba(0,0,0,.22)}
-  .btn-cyan{background:var(--cyan);color:var(--teal);padding:15px 24px;font-size:16px;width:100%}
-  .btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(0,238,219,.6);padding:14px 24px;font-size:15px;width:100%}
+ /* Top bar */
+ .topbar{
+ position:sticky;top:0;z-index:40;
+ background:rgba(2,46,43,.97);
+ color:#fff;
+ border-bottom:1px solid rgba(0,238,219,.25);
+ }
+ .topbar .wrap{
+ min-height:60px;
+ display:flex;align-items:center;justify-content:space-between;gap:12px;
+ }
+ .brand{font-weight:900;letter-spacing:-.02em;line-height:1.1}
+ .brand span{color:var(--cyan)}
+ .brand small{display:block;font-size:11px;font-weight:600;color:#bfe9e2;letter-spacing:0}
+ .btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ font-weight:800;border-radius:999px;cursor:pointer;border:0;
+ transition:filter .15s ease,transform .15s ease;
+ text-align:center;
+ }
+ .btn:hover{filter:brightness(.96)}
+ .btn:active{transform:scale(.99)}
+ .btn-wa{background:var(--lime);color:var(--teal);padding:10px 18px;font-size:14px;white-space:nowrap}
+ .btn-main{background:var(--lime);color:var(--teal);padding:16px 26px;font-size:17px;width:100%;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+ .btn-cyan{background:var(--cyan);color:var(--teal);padding:15px 24px;font-size:16px;width:100%}
+ .btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(0,238,219,.6);padding:14px 24px;font-size:15px;width:100%}
 
-  /* Hero */
-  .hero{
-    background:linear-gradient(150deg,#011a18 0%,var(--teal) 55%,var(--teal-2) 100%);
-    color:#fff;
-    padding:38px 0 44px;
-  }
-  .hero-grid{display:grid;gap:28px;align-items:center}
-  .badge{
-    display:inline-flex;align-items:center;gap:8px;
-    background:rgba(255,255,255,.1);
-    border:1px solid rgba(0,238,219,.4);
-    color:var(--cyan);
-    font-size:13px;font-weight:700;
-    padding:7px 14px;border-radius:999px;margin-bottom:18px;
-  }
-  .badge i{width:8px;height:8px;border-radius:50%;background:var(--lime);display:inline-block}
-  h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;font-weight:900}
-  h1 .hl{color:var(--cyan)}
-  .hero p.lead{margin:16px 0 22px;font-size:16px;color:#d7f3ee;max-width:560px}
-  .hero p.lead strong{color:#fff}
-  .hero p.lead .price{color:var(--lime);font-weight:900}
-  .micro{margin-top:10px;font-size:13px;color:#bfe9e2;text-align:center}
-  .benefits{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-  .benefits span{
-    background:rgba(255,255,255,.1);
-    border:1px solid rgba(255,255,255,.18);
-    padding:7px 12px;border-radius:999px;font-size:13px;font-weight:700;
-  }
-  .hero-photo{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(0,238,219,.35);background:#fff}
-  .hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:32% 50%}
-  .hero-photo figcaption{background:#fff;color:var(--muted);font-size:12px;padding:9px 14px}
+ /* Hero */
+ .hero{
+ background:linear-gradient(150deg,#011a18 0%,var(--teal) 55%,var(--teal-2) 100%);
+ color:#fff;
+ padding:38px 0 44px;
+ }
+ .hero-grid{display:grid;gap:28px;align-items:center}
+ .badge{
+ display:inline-flex;align-items:center;gap:8px;
+ background:rgba(255,255,255,.1);
+ border:1px solid rgba(0,238,219,.4);
+ color:var(--cyan);
+ font-size:13px;font-weight:700;
+ padding:7px 14px;border-radius:999px;margin-bottom:18px;
+ }
+ .badge i{width:8px;height:8px;border-radius:50%;background:var(--lime);display:inline-block}
+ h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;font-weight:900}
+ h1 .hl{color:var(--cyan)}
+ .hero p.lead{margin:16px 0 22px;font-size:16px;color:#d7f3ee;max-width:560px}
+ .hero p.lead strong{color:#fff}
+ .hero p.lead .price{color:var(--lime);font-weight:900}
+ .micro{margin-top:10px;font-size:13px;color:#bfe9e2;text-align:center}
+ .benefits{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+ .benefits span{
+ background:rgba(255,255,255,.1);
+ border:1px solid rgba(255,255,255,.18);
+ padding:7px 12px;border-radius:999px;font-size:13px;font-weight:700;
+ }
+ .hero-photo{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(0,238,219,.35);background:#fff}
+ .hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:32% 50%}
+ .hero-photo figcaption{background:#fff;color:var(--muted);font-size:12px;padding:9px 14px}
 
-  section{padding:42px 0}
-  .eyebrow{
-    display:inline-block;background:var(--teal);color:var(--cyan);
-    font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
-    padding:5px 12px;border-radius:999px;margin-bottom:12px;
-  }
-  h2{font-size:27px;line-height:1.2;letter-spacing:-.02em;color:var(--teal);font-weight:900}
-  .sub{color:var(--muted);margin-top:8px;max-width:640px}
+ section{padding:42px 0}
+ .eyebrow{
+ display:inline-block;background:var(--teal);color:var(--cyan);
+ font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+ padding:5px 12px;border-radius:999px;margin-bottom:12px;
+ }
+ h2{font-size:27px;line-height:1.2;letter-spacing:-.02em;color:var(--teal);font-weight:900}
+ .sub{color:var(--muted);margin-top:8px;max-width:640px}
 
-  /* Offer */
-  .offer{
-    margin-top:24px;background:var(--teal);color:#fff;border-radius:26px;
-    padding:28px 24px;border:2px solid var(--lime);
-    box-shadow:0 18px 40px rgba(2,46,43,.22);
-  }
-  .offer .tag{
-    display:inline-block;background:var(--lime);color:var(--teal);
-    font-size:12px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;
-    padding:5px 12px;border-radius:999px;margin-bottom:14px;
-  }
-  .offer h3{font-size:26px;font-weight:900;letter-spacing:-.02em}
-  .offer .desc{color:#cdeee8;margin:6px 0 18px;font-size:15px}
-  .big-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
-  .big-price .rp{font-weight:800}
-  .big-price .num{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}
-  .big-price .per{color:#cdeee8;font-size:14px}
-  .total-first{
-    margin:14px 0 20px;background:rgba(255,255,255,.09);
-    border:1px solid rgba(0,238,219,.35);border-radius:14px;padding:12px 16px;font-size:15px;
-  }
-  .total-first strong{color:var(--lime)}
-  .features{list-style:none;display:grid;gap:10px;margin-bottom:24px;font-size:15px}
-  .features li{display:flex;gap:10px;align-items:flex-start}
-  .features li::before{content:"✓";color:var(--lime);font-weight:900;flex-shrink:0}
-  .bonus-chip{
-    display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--ink);
-    border-radius:10px;padding:4px 10px;font-weight:800;font-size:14px;
-  }
-  .alt-packages{margin-top:16px;display:grid;gap:12px}
-  .alt{
-    background:#fff;border:1px solid var(--line);border-radius:18px;
-    padding:18px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;
-  }
-  .alt h3{font-size:18px;color:var(--teal)}
-  .alt .alt-price{font-weight:900;font-size:20px;color:var(--teal)}
-  .alt .alt-note{color:var(--muted);font-size:13px;width:100%}
-  .alt a{color:var(--teal);font-weight:800;text-decoration:underline;text-underline-offset:3px}
-  .note-small{margin-top:16px;color:var(--muted);font-size:14px}
-  .note-small a{font-weight:800;color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+ /* Offer */
+ .offer{
+ margin-top:24px;background:var(--teal);color:#fff;border-radius:26px;
+ padding:28px 24px;border:2px solid var(--lime);
+ box-shadow:0 18px 40px rgba(2,46,43,.22);
+ }
+ .offer .tag{
+ display:inline-block;background:var(--lime);color:var(--teal);
+ font-size:12px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;
+ padding:5px 12px;border-radius:999px;margin-bottom:14px;
+ }
+ .offer h3{font-size:26px;font-weight:900;letter-spacing:-.02em}
+ .offer .desc{color:#cdeee8;margin:6px 0 18px;font-size:15px}
+ .big-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+ .big-price .rp{font-weight:800}
+ .big-price .num{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}
+ .big-price .per{color:#cdeee8;font-size:14px}
+ .total-first{
+ margin:14px 0 20px;background:rgba(255,255,255,.09);
+ border:1px solid rgba(0,238,219,.35);border-radius:14px;padding:12px 16px;font-size:15px;
+ }
+ .total-first strong{color:var(--lime)}
+ .features{list-style:none;display:grid;gap:10px;margin-bottom:24px;font-size:15px}
+ .features li{display:flex;gap:10px;align-items:flex-start}
+ .features li::before{content:"✓";color:var(--lime);font-weight:900;flex-shrink:0}
+ .bonus-chip{
+ display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--ink);
+ border-radius:10px;padding:4px 10px;font-weight:800;font-size:14px;
+ }
+ .alt-packages{margin-top:16px;display:grid;gap:12px}
+ .alt{
+ background:#fff;border:1px solid var(--line);border-radius:18px;
+ padding:18px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;
+ }
+ .alt h3{font-size:18px;color:var(--teal)}
+ .alt .alt-price{font-weight:900;font-size:20px;color:var(--teal)}
+ .alt .alt-note{color:var(--muted);font-size:13px;width:100%}
+ .alt a{color:var(--teal);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+ .note-small{margin-top:16px;color:var(--muted);font-size:14px}
+ .note-small a{font-weight:800;color:var(--teal);text-decoration:underline;text-underline-offset:3px}
 
-  /* Cek lokasi */
-  .cek-card{
-    margin-top:24px;background:#fff;border:1px solid var(--line);
-    border-radius:26px;overflow:hidden;box-shadow:0 14px 34px rgba(2,46,43,.1);
-  }
-  .cek-head{background:var(--teal);color:#fff;padding:24px;text-align:center}
-  .cek-head h2{color:#fff}
-  .cek-head p{color:#cdeee8;font-size:14px;margin-top:8px}
-  .cek-body{padding:24px}
-  .cek-result{display:none;margin-top:16px;border-radius:16px;padding:16px;font-size:15px}
-  .cek-result.show{display:block}
-  .cek-result.ok{background:#e9fbe7;border:1px solid #9fe870;color:#14532d}
-  .cek-result.warn{background:#fff7e0;border:1px solid #f2cf6b;color:#6b4e00}
-  .cek-result.info{background:var(--mint);border:1px solid var(--line);color:var(--teal)}
-  .cek-result .btn{margin-top:14px}
-  .cek-manual{margin-top:16px;text-align:center;font-size:14px;color:var(--muted)}
-  .cek-manual a{font-weight:800;color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+ /* Cek lokasi */
+ .cek-card{
+ margin-top:24px;background:#fff;border:1px solid var(--line);
+ border-radius:26px;overflow:hidden;box-shadow:0 14px 34px rgba(2,46,43,.1);
+ }
+ .cek-head{background:var(--teal);color:#fff;padding:24px;text-align:center}
+ .cek-head h2{color:#fff}
+ .cek-head p{color:#cdeee8;font-size:14px;margin-top:8px}
+ .cek-body{padding:24px}
+ .cek-result{display:none;margin-top:16px;border-radius:16px;padding:16px;font-size:15px}
+ .cek-result.show{display:block}
+ .cek-result.ok{background:#e9fbe7;border:1px solid #9fe870;color:#14532d}
+ .cek-result.warn{background:#fff7e0;border:1px solid #f2cf6b;color:#6b4e00}
+ .cek-result.info{background:var(--mint);border:1px solid var(--line);color:var(--teal)}
+ .cek-result .btn{margin-top:14px}
+ .cek-manual{margin-top:16px;text-align:center;font-size:14px;color:var(--muted)}
+ .cek-manual a{font-weight:800;color:var(--teal);text-decoration:underline;text-underline-offset:3px}
 
-  /* Steps */
-  .steps-grid{display:grid;gap:24px;margin-top:24px;align-items:start}
-  .step{
-    display:flex;gap:16px;background:#fff;border:1px solid var(--line);
-    border-radius:18px;padding:20px;margin-bottom:12px;
-  }
-  .step .no{
-    flex-shrink:0;width:38px;height:38px;border-radius:50%;
-    background:var(--teal);color:var(--cyan);
-    display:flex;align-items:center;justify-content:center;font-weight:900;
-  }
-  .step h3{color:var(--teal);font-size:17px}
-  .step p{color:var(--muted);font-size:14px;margin-top:3px}
-  .steps-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
-  .steps-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 42%}
-  .steps-photo figcaption{font-size:12px;color:var(--muted);padding:9px 14px}
+ /* Steps */
+ .steps-grid{display:grid;gap:24px;margin-top:24px;align-items:start}
+ .step{
+ display:flex;gap:16px;background:#fff;border:1px solid var(--line);
+ border-radius:18px;padding:20px;margin-bottom:12px;
+ }
+ .step .no{
+ flex-shrink:0;width:38px;height:38px;border-radius:50%;
+ background:var(--teal);color:var(--cyan);
+ display:flex;align-items:center;justify-content:center;font-weight:900;
+ }
+ .step h3{color:var(--teal);font-size:17px}
+ .step p{color:var(--muted);font-size:14px;margin-top:3px}
+ .steps-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+ .steps-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 42%}
+ .steps-photo figcaption{font-size:12px;color:var(--muted);padding:9px 14px}
 
-  /* Payment */
-  .pay-box{
-    margin-top:24px;background:#fff;border:1.5px solid var(--cyan);
-    border-radius:22px;padding:24px;
-  }
-  .pay-box h3{color:var(--teal);font-size:20px;margin-bottom:10px}
-  .pay-box p{color:var(--muted);font-size:15px;margin-bottom:10px}
-  .pay-box .domain{
-    display:inline-block;background:var(--mint);border:1px solid var(--line);
-    border-radius:10px;padding:6px 12px;font-weight:800;color:var(--teal);font-size:14px;word-break:break-all;
-  }
-  .pay-box .warn-line{color:#9a3412;font-weight:800}
+ /* Payment */
+ .pay-box{
+ margin-top:24px;background:#fff;border:1.5px solid var(--cyan);
+ border-radius:22px;padding:24px;
+ }
+ .pay-box h3{color:var(--teal);font-size:20px;margin-bottom:10px}
+ .pay-box p{color:var(--muted);font-size:15px;margin-bottom:10px}
+ .pay-box .domain{
+ display:inline-block;background:var(--mint);border:1px solid var(--line);
+ border-radius:10px;padding:6px 12px;font-weight:800;color:var(--teal);font-size:14px;word-break:break-all;
+ }
+ .pay-box .warn-line{color:#9a3412;font-weight:800}
 
-  /* FAQ */
-  .faq{margin-top:22px;display:grid;gap:10px}
-  details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
-  summary{font-weight:800;color:var(--teal);cursor:pointer}
-  details p{color:var(--muted);font-size:14px;margin-top:10px}
+ /* FAQ */
+ .faq{margin-top:22px;display:grid;gap:10px}
+ details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+ summary{font-weight:800;color:var(--teal);cursor:pointer}
+ details p{color:var(--muted);font-size:14px;margin-top:10px}
 
-  /* Closing */
-  .closing{background:var(--teal);color:#fff;text-align:center;border-radius:26px;padding:34px 24px}
-  .closing h2{color:#fff}
-  .closing p{color:#cdeee8;margin:10px auto 22px;max-width:520px}
-  .closing .cta-row{display:grid;gap:12px;max-width:520px;margin:0 auto}
-  footer{padding:28px 0 10px;text-align:center;color:var(--muted);font-size:12px}
-  footer strong{color:var(--teal)}
+ /* Closing */
+ .closing{background:var(--teal);color:#fff;text-align:center;border-radius:26px;padding:34px 24px}
+ .closing h2{color:#fff}
+ .closing p{color:#cdeee8;margin:10px auto 22px;max-width:520px}
+ .closing .cta-row{display:grid;gap:12px;max-width:520px;margin:0 auto}
+ footer{padding:28px 0 10px;text-align:center;color:var(--muted);font-size:12px}
+ footer strong{color:var(--teal)}
 
-  /* Sticky CTA */
-  .sticky-cta{
-    position:fixed;left:0;right:0;bottom:0;z-index:50;
-    background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
-    border-top:1px solid var(--line);
-    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-  }
-  .sticky-cta .inner{max-width:720px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:10px}
-  .sticky-cta .btn{padding:14px 10px;font-size:15px}
-  .btn-sticky-cek{background:var(--teal);color:#fff}
-  .btn-sticky-wa{background:var(--lime);color:var(--teal)}
+ /* Sticky CTA */
+ .sticky-cta{
+ position:fixed;left:0;right:0;bottom:0;z-index:50;
+ background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+ border-top:1px solid var(--line);
+ padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+ }
+ .sticky-cta .inner{max-width:720px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:10px}
+ .sticky-cta .btn{padding:14px 10px;font-size:15px}
+ .btn-sticky-cek{background:var(--teal);color:#fff}
+ .btn-sticky-wa{background:var(--lime);color:var(--teal)}
 
-  @media (min-width:820px){
-    h1{font-size:48px}
-    h2{font-size:34px}
-    .hero{padding:64px 0}
-    .hero-grid{grid-template-columns:1.05fr .95fr;gap:44px}
-    .micro{text-align:left}
-    .btn-main,.btn-cyan{width:auto}
-    .cek-body .btn-cyan{width:100%}
-    .offer{padding:36px}
-    .features{grid-template-columns:1fr 1fr}
-    .steps-grid{grid-template-columns:1.15fr .85fr}
-    .closing .cta-row{grid-template-columns:1fr 1fr}
-  }
+ @media (min-width:820px){
+ h1{font-size:48px}
+ h2{font-size:34px}
+ .hero{padding:64px 0}
+ .hero-grid{grid-template-columns:1.05fr .95fr;gap:44px}
+ .micro{text-align:left}
+ .btn-main,.btn-cyan{width:auto}
+ .cek-body .btn-cyan{width:100%}
+ .offer{padding:36px}
+ .features{grid-template-columns:1fr 1fr}
+ .steps-grid{grid-template-columns:1.15fr .85fr}
+ .closing .cta-row{grid-template-columns:1fr 1fr}
+ }
 </style>
 </head>
 <body>
 
 <header class="topbar">
-  <div class="wrap">
-    <div class="brand">MyRepublic <span>Air</span><small>Kalimantan Selatan</small></div>
-    <a class="btn btn-wa wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-       data-msg="[LP Air] Halo, saya mau cek MyRepublic Air di lokasi saya.">Chat WhatsApp</a>
-  </div>
+ <div class="wrap">
+ <div class="brand">MyRepublic <span>Air</span><small>Kalimantan Selatan</small></div>
+ <a class="btn btn-wa wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau cek MyRepublic Air di lokasi saya.">Chat WhatsApp</a>
+ </div>
 </header>
 
 <!-- HERO -->
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="badge"><i></i> Untuk rumah dan kos belum tercover fiber</div>
-      <h1>Belum tercover fiber? WiFi unlimited <span class="hl">tanpa tarik kabel.</span></h1>
-      <p class="lead">
-        MyRepublic Air kecepatan hingga <strong>100 Mbps</strong>, tanpa kuota habis.
-        Paket Hemat skema rental <span class="price">Rp127.650 per 30 hari</span>, sudah termasuk PPN.
-        Cek dulu lokasi rumah atau kos kamu, kalau sistem bilang bisa, baru lanjut daftar.
-      </p>
-      <a href="#cek-lokasi" class="btn btn-main">Cek Lokasiku Sekarang</a>
-      <p class="micro">Gratis cek. Belum wajib daftar atau bayar.</p>
-      <div class="benefits">
-        <span>Unlimited tanpa kuota</span>
-        <span>Tanpa tarik kabel</span>
-        <span>Hingga 100 Mbps</span>
-      </div>
-    </div>
-    <figure class="hero-photo">
-      <img onerror="this.onerror=null;this.src='asset/modem-box.jpg'" src="asset/modem-box.svg" alt="Modem MyRepublic Air dan box kemasannya" loading="eager">
-      <figcaption>Foto modem asli yang dikirim ke pelanggan.</figcaption>
-    </figure>
-  </div>
+ <div class="wrap hero-grid">
+ <div>
+ <div class="badge"><i></i> Untuk rumah dan kos belum tercover fiber</div>
+ <h1>Belum tercover fiber? WiFi unlimited <span class="hl">tanpa tarik kabel.</span></h1>
+ <p class="lead">
+ MyRepublic Air kecepatan hingga <strong>100 Mbps</strong>, tanpa kuota habis.
+ Paket Hemat skema rental <span class="price">Rp127.650 per 30 hari</span>, sudah termasuk PPN.
+ Cek dulu lokasi rumah atau kos kamu, kalau sistem bilang bisa, baru lanjut daftar.
+ </p>
+ <a href="#cek-lokasi" class="btn btn-main">Cek Lokasiku Sekarang</a>
+ <p class="micro">Gratis cek. Belum wajib daftar atau bayar.</p>
+ <div class="benefits">
+ <span>Unlimited tanpa kuota</span>
+ <span>Tanpa tarik kabel</span>
+ <span>Hingga 100 Mbps</span>
+ </div>
+ </div>
+ <figure class="hero-photo">
+ <img src="asset/modem-box.jpeg" onerror="this.onerror=null;this.src='asset/mobile-hero.jpeg'" alt="Modem MyRepublic Air dan box kemasannya" loading="eager">
+ <figcaption>Foto modem asli yang dikirim ke pelanggan.</figcaption>
+ </figure>
+ </div>
 </section>
 
 <!-- PENAWARAN -->
 <section id="paket">
-  <div class="wrap">
-    <span class="eyebrow">Paket Rekomendasi</span>
-    <h2>Mulai dari yang paling hemat</h2>
-    <p class="sub">Satu penawaran utama supaya tidak bingung. Harga yang ditampilkan sudah termasuk PPN.</p>
+ <div class="wrap">
+ <span class="eyebrow">Paket Rekomendasi</span>
+ <h2>Mulai dari yang paling hemat</h2>
+ <p class="sub">Satu penawaran utama supaya tidak bingung. Harga yang ditampilkan sudah termasuk PPN.</p>
 
-    <div class="offer">
-      <span class="tag">Rekomendasi</span>
-      <h3>Air Hemat, Rental Modem</h3>
-      <p class="desc">Buat rumah dan kos yang butuh internet unlimited tanpa ribet tarik kabel.</p>
-      <div class="big-price">
-        <span class="rp">Rp</span><span class="num">127.650</span><span class="per">/ 30 hari, sudah termasuk PPN</span>
-      </div>
-      <div class="total-first">Total bayar pertama: <strong>Rp127.650</strong></div>
-      <ul class="features">
-        <li>Kecepatan hingga 100 Mbps</li>
-        <li>Unlimited, tanpa kuota habis</li>
-        <li>Modem skema rental</li>
-        <li><span class="bonus-chip">Bonus <img class="logo-vidio" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K" alt="Vidio"> Starter, 27 tayangan</span></li>
-        <li>Kontrak layanan 12 bulan</li>
-        <li>Colok sendiri, ada flyer panduan</li>
-      </ul>
-      <a class="btn btn-main wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-         data-msg="[LP Air] Halo, saya mau cek dan daftar MyRepublic Air Hemat rental Rp127.650 per 30 hari. Lokasi saya di: ">Cek dan Daftar Air Hemat via WhatsApp</a>
-    </div>
+ <div class="offer">
+ <span class="tag">Rekomendasi</span>
+ <h3>Air Hemat, Rental Modem</h3>
+ <p class="desc">Buat rumah dan kos yang butuh internet unlimited tanpa ribet tarik kabel.</p>
+ <div class="big-price">
+ <span class="rp">Rp</span><span class="num">127.650</span><span class="per">/ 30 hari, sudah termasuk PPN</span>
+ </div>
+ <div class="total-first">Total bayar pertama: <strong>Rp127.650</strong></div>
+ <ul class="features">
+ <li>Kecepatan hingga 100 Mbps</li>
+ <li>Unlimited, tanpa kuota habis</li>
+ <li>Modem skema rental</li>
+ <li><span class="bonus-chip">Bonus <img class="logo-vidio" src="asset/logo-vidio.svg" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K'" alt="Vidio"> Starter, 27 tayangan</span></li>
+ <li>Kontrak layanan 12 bulan</li>
+ <li>Colok sendiri, ada flyer panduan</li>
+ </ul>
+ <a class="btn btn-main wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau cek dan daftar MyRepublic Air Hemat rental Rp127.650 per 30 hari. Lokasi saya di: ">Cek dan Daftar Air Hemat via WhatsApp</a>
+ </div>
 
-    <div class="alt-packages">
-      <div class="alt">
-        <div>
-          <h3>Air Keluarga</h3>
-          <div>Bonus <img class="logo-vidio small" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K" alt="Vidio"> Basic, 44 tayangan</div>
-        </div>
-        <div>
-          <div class="alt-price">Rp149.850</div>
-          <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-             data-msg="[LP Air] Halo, saya mau cek dan daftar MyRepublic Air Keluarga rental Rp149.850 per 30 hari. Lokasi saya di: ">Pilih Keluarga</a>
-        </div>
-        <p class="alt-note">Per 30 hari, sudah termasuk PPN, skema rental.</p>
-      </div>
-      <div class="alt">
-        <div>
-          <h3>Air Prima</h3>
-          <div>Bonus <img class="logo-vidio small" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K" alt="Vidio"> Platinum, 61 tayangan</div>
-        </div>
-        <div>
-          <div class="alt-price">Rp160.950</div>
-          <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-             data-msg="[LP Air] Halo, saya mau cek dan daftar MyRepublic Air Prima rental Rp160.950 per 30 hari. Lokasi saya di: ">Pilih Prima</a>
-        </div>
-        <p class="alt-note">Per 30 hari, sudah termasuk PPN, skema rental.</p>
-      </div>
-    </div>
-    <p class="note-small">
-      Kecepatan ketiga paket sama, hingga 100 Mbps dan sama-sama unlimited. Perbedaan utamanya bonus
-      <img class="logo-vidio small" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K" alt="Vidio">.
-      Mau skema beli modem?
-      <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-         data-msg="[LP Air] Halo, saya mau tanya skema beli modem MyRepublic Air.">Tanya admin</a>.
-    </p>
-  </div>
+ <div class="alt-packages">
+ <div class="alt">
+ <div>
+ <h3>Air Keluarga</h3>
+ <div>Bonus <img class="logo-vidio small" src="asset/logo-vidio.svg" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K'" alt="Vidio"> Basic, 44 tayangan</div>
+ </div>
+ <div>
+ <div class="alt-price">Rp149.850</div>
+ <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau cek dan daftar MyRepublic Air Keluarga rental Rp149.850 per 30 hari. Lokasi saya di: ">Pilih Keluarga</a>
+ </div>
+ <p class="alt-note">Per 30 hari, sudah termasuk PPN, skema rental.</p>
+ </div>
+ <div class="alt">
+ <div>
+ <h3>Air Prima</h3>
+ <div>Bonus <img class="logo-vidio small" src="asset/logo-vidio.svg" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K'" alt="Vidio"> Platinum, 61 tayangan</div>
+ </div>
+ <div>
+ <div class="alt-price">Rp160.950</div>
+ <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau cek dan daftar MyRepublic Air Prima rental Rp160.950 per 30 hari. Lokasi saya di: ">Pilih Prima</a>
+ </div>
+ <p class="alt-note">Per 30 hari, sudah termasuk PPN, skema rental.</p>
+ </div>
+ </div>
+ <p class="note-small">
+ Kecepatan ketiga paket sama, hingga 100 Mbps dan sama-sama unlimited. Perbedaan utamanya bonus
+ <img class="logo-vidio small" src="asset/logo-vidio.svg" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K'" alt="Vidio">.
+ Mau skema beli modem?
+ <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau tanya skema beli modem MyRepublic Air.">Tanya admin</a>.
+ </p>
+ </div>
 </section>
 
 <!-- CEK LOKASI -->
 <section id="cek-lokasi" style="padding-top:0">
-  <div class="wrap">
-    <div class="cek-card">
-      <div class="cek-head">
-        <h2>Cek Lokasi Rumah atau Kos Kamu</h2>
-        <p>Lokasi hanya dipakai untuk cek jangkauan sistem. Jangan lanjut pembayaran sebelum hasil cek keluar dan data terverifikasi.</p>
-      </div>
-      <div class="cek-body">
-        <button type="button" class="btn btn-cyan" id="btnGPS">Gunakan Lokasi Saya (GPS)</button>
-        <div class="cek-result" id="cekResult" role="status" aria-live="polite"></div>
-        <p class="cek-manual">
-          GPS tidak bisa atau izin lokasi ditolak?
-          <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-             data-msg="[LP Air] Halo, saya mau cek manual MyRepublic Air. Saya kirim shareloc lokasi saya, kecamatan/desa saya: ">Chat WhatsApp dan kirim shareloc</a>
-        </p>
-      </div>
-    </div>
-  </div>
+ <div class="wrap">
+ <div class="cek-card">
+ <div class="cek-head">
+ <h2>Cek Lokasi Rumah atau Kos Kamu</h2>
+ <p>Lokasi hanya dipakai untuk cek jangkauan sistem. Jangan lanjut pembayaran sebelum hasil cek keluar dan data terverifikasi.</p>
+ </div>
+ <div class="cek-body">
+ <button type="button" class="btn btn-cyan" id="btnGPS">Gunakan Lokasi Saya (GPS)</button>
+ <div class="cek-result" id="cekResult" role="status" aria-live="polite"></div>
+ <p class="cek-manual">
+ GPS tidak bisa atau izin lokasi ditolak?
+ <a class="wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau cek manual MyRepublic Air. Saya kirim shareloc lokasi saya, kecamatan/desa saya: ">Chat WhatsApp dan kirim shareloc</a>
+ </p>
+ </div>
+ </div>
+ </div>
 </section>
 
 <!-- CARA PASANG -->
 <section style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow">Cara Pasang</span>
-    <h2>Tidak ada teknisi tarik kabel</h2>
-    <p class="sub">Prosesnya daftar, modem dikirim, lalu colok sendiri di rumah atau kos.</p>
-    <div class="steps-grid">
-      <div>
-        <div class="step">
-          <div class="no">1</div>
-          <div>
-            <h3>Hari ini: registrasi, verifikasi, pembayaran pertama</h3>
-            <p>Setelah lokasi dicek sistem dan data valid, pembayaran pertama dilakukan hari ini juga.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div class="no">2</div>
-          <div>
-            <h3>Hari ini juga: modem dikirim</h3>
-            <p>Modem dikirim lewat POS atau JNE ke alamat kamu.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div class="no">3</div>
-          <div>
-            <h3>2 sampai 3 hari: sampai dan siap online</h3>
-            <p>Barang sampai langsung aktivasi. Colok sendiri mengikuti flyer panduan di dalam box.</p>
-          </div>
-        </div>
-      </div>
-      <figure class="steps-photo">
-        <img onerror="this.onerror=null;this.src='asset/modem-tangan.jpg'" src="asset/modem-tangan.svg" alt="Modem MyRepublic Air dipegang tangan dengan indikator menyala" loading="lazy">
-        <figcaption>Colok sendiri, ada flyer panduannya.</figcaption>
-      </figure>
-    </div>
-  </div>
+ <div class="wrap">
+ <span class="eyebrow">Cara Pasang</span>
+ <h2>Tidak ada teknisi tarik kabel</h2>
+ <p class="sub">Prosesnya daftar, modem dikirim, lalu colok sendiri di rumah atau kos.</p>
+ <div class="steps-grid">
+ <div>
+ <div class="step">
+ <div class="no">1</div>
+ <div>
+ <h3>Hari ini: registrasi, verifikasi, pembayaran pertama</h3>
+ <p>Setelah lokasi dicek sistem dan data valid, pembayaran pertama dilakukan hari ini juga.</p>
+ </div>
+ </div>
+ <div class="step">
+ <div class="no">2</div>
+ <div>
+ <h3>Hari ini juga: modem dikirim</h3>
+ <p>Modem dikirim lewat POS atau JNE ke alamat kamu.</p>
+ </div>
+ </div>
+ <div class="step">
+ <div class="no">3</div>
+ <div>
+ <h3>2 sampai 3 hari: sampai dan siap online</h3>
+ <p>Barang sampai langsung aktivasi. Colok sendiri mengikuti flyer panduan di dalam box.</p>
+ </div>
+ </div>
+ </div>
+ <figure class="steps-photo">
+ <img src="asset/mobile-hero.jpeg" onerror="this.onerror=null;this.src='asset/modem-box.jpeg'" alt="Tampilan penggunaan MyRepublic Air di perangkat mobile" loading="lazy">
+ <figcaption>Colok sendiri, ada flyer panduannya.</figcaption>
+ </figure>
+ </div>
+ </div>
 </section>
 
 <!-- PEMBAYARAN -->
 <section style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow">Pembayaran Aman</span>
-    <h2>Bayar lewat Virtual Account resmi</h2>
-    <div class="pay-box">
-      <h3>Virtual Account dikirim otomatis dari WhatsApp resmi MyRepublic</h3>
-      <p>Setelah data dan lokasi kamu valid dan terverifikasi, Virtual Account dikirim otomatis dari WhatsApp resmi MyRepublic. Link pembayarannya memakai domain resmi ini:</p>
-      <p><span class="domain">freyapay.myrepublic.net.id</span></p>
-      <p>Total bayar pertama paket Air Hemat rental: <strong>Rp127.650</strong>, sudah termasuk PPN.</p>
-      <p class="warn-line">Jangan transfer ke rekening pribadi.</p>
-    </div>
-  </div>
+ <div class="wrap">
+ <span class="eyebrow">Pembayaran Aman</span>
+ <h2>Bayar lewat Virtual Account resmi</h2>
+ <div class="pay-box">
+ <h3>Virtual Account dikirim otomatis dari WhatsApp resmi MyRepublic</h3>
+ <p>Setelah data dan lokasi kamu valid dan terverifikasi, Virtual Account dikirim otomatis dari WhatsApp resmi MyRepublic. Link pembayarannya memakai domain resmi ini:</p>
+ <p><span class="domain">freyapay.myrepublic.net.id</span></p>
+ <p>Total bayar pertama paket Air Hemat rental: <strong>Rp127.650</strong>, sudah termasuk PPN.</p>
+ <p class="warn-line">Jangan transfer ke rekening pribadi.</p>
+ </div>
+ </div>
 </section>
 
 <!-- FAQ -->
 <section style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow">Tanya Jawab</span>
-    <h2>Yang paling sering ditanyakan</h2>
-    <div class="faq">
-      <details>
-        <summary>Ini pakai kabel atau tidak?</summary>
-        <p>Tidak tarik kabel. Modem dicolok ke listrik, lalu HP dan laptop tersambung ke WiFi modem. HP kamu tidak perlu 5G.</p>
-      </details>
-      <details>
-        <summary>Kapan bisa online?</summary>
-        <p>Registrasi, verifikasi, pembayaran pertama, dan pengiriman modem dilakukan hari ini. Modem sampai dalam 2 sampai 3 hari lewat POS atau JNE, lalu aktivasi colok sendiri dengan flyer panduan dan siap online.</p>
-      </details>
-      <details>
-        <summary>Bayar pertama berapa?</summary>
-        <p>Paket Air Hemat skema rental total bayar pertama Rp127.650, sudah termasuk PPN. Pembayaran lewat Virtual Account yang dikirim otomatis dari WhatsApp resmi MyRepublic setelah data dan lokasi valid dan terverifikasi.</p>
-      </details>
-      <details>
-        <summary>Kalau sinyal di tempat saya kurang bagus bagaimana?</summary>
-        <p>Karena itu lokasi dicek sistem dulu sebelum pembayaran. Kecepatan hingga 100 Mbps tergantung kondisi sinyal di titik rumah atau kos kamu. Setelah pembayaran, pendaftaran tidak bisa dibatalkan, jadi jangan bayar sebelum hasil cek keluar dan ketentuan dijelaskan admin.</p>
-      </details>
-      <details>
-        <summary>Kontraknya berapa lama?</summary>
-        <p>Kontrak layanan 12 bulan. Jika pembayaran berhenti, layanan diisolir dan tagihan tetap berjalan sesuai kontrak.</p>
-      </details>
-      <details>
-        <summary>Kalau pindah kos atau alamat bagaimana?</summary>
-        <p>Modem terkunci ke satu BTS atau lokasi terdaftar. Hubungi CS MyRepublic dulu sebelum pindah, jangan asal membawa modem ke alamat baru.</p>
-      </details>
-      <details>
-        <summary>Beda Hemat, Keluarga, dan Prima apa?</summary>
-        <p>Kecepatannya sama, hingga 100 Mbps dan sama-sama unlimited. Perbedaan utamanya bonus <img class="logo-vidio small" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K" alt="Vidio">: Hemat dapat Starter 27 tayangan, Keluarga dapat Basic 44 tayangan, Prima dapat Platinum 61 tayangan.</p>
-      </details>
-    </div>
-  </div>
+ <div class="wrap">
+ <span class="eyebrow">Tanya Jawab</span>
+ <h2>Yang paling sering ditanyakan</h2>
+ <div class="faq">
+ <details>
+ <summary>Ini pakai kabel atau tidak?</summary>
+ <p>Tidak tarik kabel. Modem dicolok ke listrik, lalu HP dan laptop tersambung ke WiFi modem. HP kamu tidak perlu 5G.</p>
+ </details>
+ <details>
+ <summary>Kapan bisa online?</summary>
+ <p>Registrasi, verifikasi, pembayaran pertama, dan pengiriman modem dilakukan hari ini. Modem sampai dalam 2 sampai 3 hari lewat POS atau JNE, lalu aktivasi colok sendiri dengan flyer panduan dan siap online.</p>
+ </details>
+ <details>
+ <summary>Bayar pertama berapa?</summary>
+ <p>Paket Air Hemat skema rental total bayar pertama Rp127.650, sudah termasuk PPN. Pembayaran lewat Virtual Account yang dikirim otomatis dari WhatsApp resmi MyRepublic setelah data dan lokasi valid dan terverifikasi.</p>
+ </details>
+ <details>
+ <summary>Kalau sinyal di tempat saya kurang bagus bagaimana?</summary>
+ <p>Karena itu lokasi dicek sistem dulu sebelum pembayaran. Kecepatan hingga 100 Mbps tergantung kondisi sinyal di titik rumah atau kos kamu. Setelah pembayaran, pendaftaran tidak bisa dibatalkan, jadi jangan bayar sebelum hasil cek keluar dan ketentuan dijelaskan admin.</p>
+ </details>
+ <details>
+ <summary>Kontraknya berapa lama?</summary>
+ <p>Kontrak layanan 12 bulan. Jika pembayaran berhenti, layanan diisolir dan tagihan tetap berjalan sesuai kontrak.</p>
+ </details>
+ <details>
+ <summary>Kalau pindah kos atau alamat bagaimana?</summary>
+ <p>Modem terkunci ke satu BTS atau lokasi terdaftar. Hubungi CS MyRepublic dulu sebelum pindah, jangan asal membawa modem ke alamat baru.</p>
+ </details>
+ <details>
+ <summary>Beda Hemat, Keluarga, dan Prima apa?</summary>
+ <p>Kecepatannya sama, hingga 100 Mbps dan sama-sama unlimited. Perbedaan utamanya bonus <img class="logo-vidio small" src="asset/logo-vidio.svg" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MiAyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWaWRpbyI+CiAgPHRleHQgeD0iMCIgeT0iMjMiIGZpbGw9IiNGRjI2NjIiIGZvbnQtZmFtaWx5PSJJbnRlciwgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIyNyIgbGV0dGVyLXNwYWNpbmc9Ii0xLjUiPnZpZGlvPC90ZXh0Pgo8L3N2Zz4K'" alt="Vidio">: Hemat dapat Starter 27 tayangan, Keluarga dapat Basic 44 tayangan, Prima dapat Platinum 61 tayangan.</p>
+ </details>
+ </div>
+ </div>
 </section>
 
 <!-- PENUTUP -->
 <section style="padding-top:0">
-  <div class="wrap">
-    <div class="closing">
-      <h2>Masih ragu lokasimu bisa atau tidak?</h2>
-      <p>Cek dulu, gratis. Kalau sistem bilang bisa dan kamu cocok dengan ketentuannya, baru lanjut daftar.</p>
-      <div class="cta-row">
-        <a href="#cek-lokasi" class="btn btn-main">Cek Lokasiku Sekarang</a>
-        <a class="btn btn-outline wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-           data-msg="[LP Air] Halo, saya mau cek MyRepublic Air Hemat rental di lokasi saya. Kecamatan/desa saya: ">Chat WhatsApp</a>
-      </div>
-    </div>
-    <footer>
-      <strong>MyRepublic Air Kalsel</strong><br>
-      Harga per 30 hari sudah termasuk PPN. Kecepatan hingga 100 Mbps tergantung kondisi sinyal.
-      Kontrak layanan 12 bulan. Syarat dan ketentuan berlaku.
-    </footer>
-  </div>
+ <div class="wrap">
+ <div class="closing">
+ <h2>Masih ragu lokasimu bisa atau tidak?</h2>
+ <p>Cek dulu, gratis. Kalau sistem bilang bisa dan kamu cocok dengan ketentuannya, baru lanjut daftar.</p>
+ <div class="cta-row">
+ <a href="#cek-lokasi" class="btn btn-main">Cek Lokasiku Sekarang</a>
+ <a class="btn btn-outline wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau cek MyRepublic Air Hemat rental di lokasi saya. Kecamatan/desa saya: ">Chat WhatsApp</a>
+ </div>
+ </div>
+ <footer>
+ <strong>MyRepublic Air Kalsel</strong><br>
+ Harga per 30 hari sudah termasuk PPN. Kecepatan hingga 100 Mbps tergantung kondisi sinyal.
+ Kontrak layanan 12 bulan. Syarat dan ketentuan berlaku.
+ </footer>
+ </div>
 </section>
 
 <!-- STICKY CTA -->
 <div class="sticky-cta">
-  <div class="inner">
-    <a href="#cek-lokasi" class="btn btn-sticky-cek">Cek Lokasi</a>
-    <a class="btn btn-sticky-wa wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
-       data-msg="[LP Air] Halo, saya mau cek MyRepublic Air Hemat rental Rp127.650 di lokasi saya.">Chat WhatsApp</a>
-  </div>
+ <div class="inner">
+ <a href="#cek-lokasi" class="btn btn-sticky-cek">Cek Lokasi</a>
+ <a class="btn btn-sticky-wa wa-link" href="https://wa.me/6281347536097" target="_blank" rel="noopener"
+ data-msg="[LP Air] Halo, saya mau cek MyRepublic Air Hemat rental Rp127.650 di lokasi saya.">Chat WhatsApp</a>
+ </div>
 </div>
 
 <script>
-  var WA_PHONE = "6281347536097";
-  // Endpoint cek otomatis yang sudah ada.
-  // Jika halaman ini dihosting di domain berbeda dari API-nya,
-  // ganti menjadi URL lengkap, contoh: "https://domainkamu.site/api/cek-fwa"
-  var FWA_CHECK_ENDPOINT = "/api/cek-fwa";
+ var WA_PHONE = "6281347536097";
+ var FWA_CHECK_ENDPOINT = "/api/cek-fwa";
 
-  function waUrl(message) {
-    return "https://wa.me/" + WA_PHONE + "?text=" + encodeURIComponent(message);
-  }
+ function waUrl(message) {
+ return "https://wa.me/" + WA_PHONE + "?text=" + encodeURIComponent(message);
+ }
 
-  // Pasang teks otomatis ke semua tombol WhatsApp
-  document.querySelectorAll(".wa-link").forEach(function (el) {
-    var msg = el.getAttribute("data-msg");
-    if (msg) el.href = waUrl(msg);
-  });
+ document.querySelectorAll(".wa-link").forEach(function (el) {
+ var msg = el.getAttribute("data-msg");
+ if (msg) el.href = waUrl(msg);
+ });
 
-  var btnGPS = document.getElementById("btnGPS");
-  var resultBox = document.getElementById("cekResult");
+ var btnGPS = document.getElementById("btnGPS");
+ var resultBox = document.getElementById("cekResult");
 
-  function showResult(type, title, body, waMessage, waLabel) {
-    resultBox.className = "cek-result show " + type;
-    resultBox.innerHTML =
-      "<strong>" + title + "</strong>" +
-      "<div style='margin-top:6px'>" + body + "</div>" +
-      (waMessage
-        ? "<a class='btn btn-main' target='_blank' rel='noopener' href='" + waUrl(waMessage) + "'>" + waLabel + "</a>"
-        : "");
-    resultBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
-  }
+ function showResult(type, title, body, waMessage, waLabel) {
+ resultBox.className = "cek-result show " + type;
+ resultBox.innerHTML =
+ "<strong>" + title + "</strong>" +
+ "<div style='margin-top:6px'>" + body + "</div>" +
+ (waMessage
+ ? "<a class='btn btn-main' target='_blank' rel='noopener' href='" + waUrl(waMessage) + "'>" + waLabel + "</a>"
+ : "");
+ resultBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+ }
 
-  function manualFallback(lat, lon, reason) {
-    var coordText = (lat !== null && lon !== null) ? " Koordinat saya: " + lat + ", " + lon + "." : "";
-    showResult(
-      "warn",
-      "Perlu dicek manual oleh admin",
-      reason + " Kirim hasil ini ke WhatsApp, admin bantu cek titik lokasi kamu.",
-      "[LP Air] Halo, saya mau cek manual MyRepublic Air Hemat rental." + coordText + " Kecamatan/desa saya: ",
-      "Kirim ke WhatsApp untuk Cek Manual"
-    );
-  }
+ function manualFallback(lat, lon, reason) {
+ var coordText = (lat !== null && lon !== null) ? " Koordinat saya: " + lat + ", " + lon + "." : "";
+ showResult(
+ "warn",
+ "Perlu dicek manual oleh admin",
+ reason + " Kirim hasil ini ke WhatsApp, admin bantu cek titik lokasi kamu.",
+ "[LP Air] Halo, saya mau cek manual MyRepublic Air Hemat rental." + coordText + " Kecamatan/desa saya: ",
+ "Kirim ke WhatsApp untuk Cek Manual"
+ );
+ }
 
-  btnGPS.addEventListener("click", function () {
-    if (!navigator.geolocation) {
-      manualFallback(null, null, "Browser kamu tidak mendukung GPS.");
-      return;
-    }
-    showResult("info", "Mengambil lokasi kamu...", "Izinkan akses lokasi di browser supaya titik rumah atau kos kamu bisa dicek sistem.", null, "");
-    navigator.geolocation.getCurrentPosition(
-      function (pos) {
-        var lat = pos.coords.latitude.toFixed(6);
-        var lon = pos.coords.longitude.toFixed(6);
-        checkCoverage(lat, lon);
-      },
-      function () {
-        manualFallback(null, null, "Izin lokasi ditolak.");
-      },
-      { enableHighAccuracy: true, timeout: 15000 }
-    );
-  });
+ btnGPS.addEventListener("click", function () {
+ if (!navigator.geolocation) {
+ manualFallback(null, null, "Browser kamu tidak mendukung GPS.");
+ return;
+ }
+ showResult("info", "Mengambil lokasi kamu...", "Izinkan akses lokasi di browser supaya titik rumah atau kos kamu bisa dicek sistem.", null, "");
+ navigator.geolocation.getCurrentPosition(
+ function (pos) {
+ var lat = pos.coords.latitude.toFixed(6);
+ var lon = pos.coords.longitude.toFixed(6);
+ checkCoverage(lat, lon);
+ },
+ function () {
+ manualFallback(null, null, "Izin lokasi ditolak.");
+ },
+ { enableHighAccuracy: true, timeout: 15000 }
+ );
+ });
 
-  function checkCoverage(lat, lon) {
-    showResult("info", "Sedang mengecek jangkauan...", "Tunggu sebentar, titik lokasi kamu sedang dicek sistem.", null, "");
-    var controller = ("AbortController" in window) ? new AbortController() : null;
-    var timer = controller ? setTimeout(function () { controller.abort(); }, 10000) : null;
+ function checkCoverage(lat, lon) {
+ showResult("info", "Sedang mengecek jangkauan...", "Tunggu sebentar, titik lokasi kamu sedang dicek sistem.", null, "");
+ var controller = ("AbortController" in window) ? new AbortController() : null;
+ var timer = controller ? setTimeout(function () { controller.abort(); }, 10000) : null;
 
-    fetch(FWA_CHECK_ENDPOINT + "?lat=" + encodeURIComponent(lat) + "&lng=" + encodeURIComponent(lon),
-      controller ? { signal: controller.signal } : {})
-      .then(function (resp) { return resp.json().then(function (data) { return { ok: resp.ok, data: data }; }); })
-      .then(function (res) {
-        if (timer) clearTimeout(timer);
-        var data = res.data || {};
-        if (!res.ok || data.ok === false) {
-          manualFallback(lat, lon, data.message || "Pengecekan otomatis belum memberi hasil pasti untuk titik ini.");
-          return;
-        }
-        if (data.covered === false) {
-          manualFallback(lat, lon, data.note || "Titik ini belum terkonfirmasi tercover, perlu verifikasi manual.");
-          return;
-        }
-        var status = data.ring || "Terjangkau";
-        showResult(
-          "ok",
-          "Lokasi kamu " + status,
-          (data.note || "Titik lokasi kamu terjangkau. Lanjut ke WhatsApp untuk verifikasi data dan pendaftaran, jangan bayar sebelum Virtual Account resmi kamu terima."),
-          "[LP Air] Halo, hasil cek lokasi saya " + status + ". Saya mau lanjut daftar MyRepublic Air Hemat rental Rp127.650. Koordinat saya: " + lat + ", " + lon + ".",
-          "Lanjut Daftar via WhatsApp"
-        );
-      })
-      .catch(function () {
-        if (timer) clearTimeout(timer);
-        manualFallback(lat, lon, "Layanan cek otomatis sedang tidak bisa dihubungi dari halaman ini.");
-      });
-  }
+ fetch(FWA_CHECK_ENDPOINT + "?lat=" + encodeURIComponent(lat) + "&lng=" + encodeURIComponent(lon),
+ controller ? { signal: controller.signal } : {})
+ .then(function (resp) { return resp.json().then(function (data) { return { ok: resp.ok, data: data }; }); })
+ .then(function (res) {
+ if (timer) clearTimeout(timer);
+ var data = res.data || {};
+ if (!res.ok || data.ok === false) {
+ manualFallback(lat, lon, data.message || "Pengecekan otomatis belum memberi hasil pasti untuk titik ini.");
+ return;
+ }
+ if (data.covered === false) {
+ manualFallback(lat, lon, data.note || "Titik ini belum terkonfirmasi tercover, perlu verifikasi manual.");
+ return;
+ }
+ var status = data.ring || "Terjangkau";
+ showResult(
+ "ok",
+ "Lokasi kamu " + status,
+ (data.note || "Titik lokasi kamu terjangkau. Lanjut ke WhatsApp untuk verifikasi data dan pendaftaran, jangan bayar sebelum Virtual Account resmi kamu terima."),
+ "[LP Air] Halo, hasil cek lokasi saya " + status + ". Saya mau lanjut daftar MyRepublic Air Hemat rental Rp127.650. Koordinat saya: " + lat + ", " + lon + ".",
+ "Lanjut Daftar via WhatsApp"
+ );
+ })
+ .catch(function () {
+ if (timer) clearTimeout(timer);
+ manualFallback(lat, lon, "Layanan cek otomatis sedang tidak bisa dihubungi dari halaman ini.");
+ });
+ }
 </script>
 </body>
 </html>
