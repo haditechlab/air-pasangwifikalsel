@@ -69,20 +69,32 @@
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
             <div class="lg:col-span-7 text-center lg:text-left">
                 <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-air-cyan/30 text-air-cyan text-xs sm:text-sm font-bold shadow-sm mb-5">
+    <!-- Hero Section (Background Modem + Box, Judul di Layer Depan) -->
+    <section class="relative overflow-hidden bg-air-dark text-white py-16 sm:py-24 lg:py-28 px-4 sm:px-6 lg:px-8">
+        <!-- Background Image Layer -->
+        <img src="asset/modem-box.jpeg"
+             onerror="this.onerror=null;this.src='https://placehold.co/1600x900/002B30/00D2D4?text=Modem+MyRepublic+Air'"
+             alt="Modem MyRepublic Air dan box kemasan"
+             class="absolute inset-0 w-full h-full object-cover object-center opacity-40"
+             loading="eager" />
+        <!-- Gradient Overlay Layer -->
+        <div class="absolute inset-0 bg-gradient-to-r from-air-dark/95 via-air-teal/85 to-air-dark/65"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="max-w-3xl text-center lg:text-left">
+                <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-air-cyan/30 text-air-cyan text-xs sm:text-sm font-bold shadow-sm mb-5">
                     <span class="w-2 h-2 rounded-full bg-air-lime animate-pulse"></span>
                     <span>Tanpa Tarik Kabel • Cek Lokasi Gratis</span>
                     <span class="inline-flex items-center gap-1.5 bg-white text-air-pink text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full shadow-sm">
                         Bonus
-                        <svg class="h-3.5 w-auto inline-block" viewBox="0 0 88 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Vidio">
-                            <text x="0" y="21" fill="#FF2662" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">vidio</text>
-                        </svg>
+                        <img src="asset/logo-vidio.svg" alt="Vidio" class="h-3.5 w-auto inline-block" />
                     </span>
                 </div>
 
-                <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight drop-shadow-md">
                     Belum Tercover Fiber? WiFi Unlimited <span class="text-air-cyan">Tanpa Tarik Kabel.</span>
                 </h1>
-                <p class="mt-4 text-sm sm:text-lg text-air-mint/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                <p class="mt-4 text-sm sm:text-lg text-air-mint/95 max-w-2xl mx-auto lg:mx-0 leading-relaxed drop-shadow">
                     Kecepatan hingga <strong class="text-white">100 Mbps</strong> tanpa batas kuota. Paket Hemat rental mulai <strong class="text-air-lime">Rp 127.650 / 30 hari</strong> (sudah termasuk PPN 11%). Cek dulu titik lokasimu sebelum daftar.
                 </p>
 
@@ -92,26 +104,12 @@
                         <span>Cek Lokasiku Sekarang</span>
                     </a>
                     <a id="heroWaBtn" href="#" target="_blank" rel="noopener noreferrer"
-                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-air-cyan/40 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition">
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 backdrop-blur-sm hover:bg-white/25 border border-air-cyan/40 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition">
                         <i data-lucide="message-circle" class="w-4 h-4 text-air-cyan"></i>
                         <span>Konsultasi WhatsApp</span>
                     </a>
                 </div>
-                <p class="mt-3 text-xs text-air-mint/75">Gratis cek • Bayar lewat Virtual Account resmi setelah terverifikasi</p>
-            </div>
-
-            <div class="lg:col-span-5">
-                <figure class="rounded-3xl overflow-hidden border border-air-cyan/35 bg-white shadow-2xl">
-                    <img src="asset/modem-box.jpeg"
-                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/002B30/00D2D4?text=Modem+MyRepublic+Air'"
-                         alt="Modem MyRepublic Air dan box kemasan"
-                         class="w-full aspect-[4/3] object-cover"
-                         loading="eager" />
-                    <figcaption class="px-4 py-2.5 text-xs text-slate-600 bg-white flex items-center justify-between">
-                        <span>Unit modem &amp; box resmi</span>
-                        <span class="font-bold text-air-teal">Plug &amp; Play</span>
-                    </figcaption>
-                </figure>
+                <p class="mt-3 text-xs text-air-mint/85">Gratis cek • Bayar lewat Virtual Account resmi setelah terverifikasi</p>
             </div>
         </div>
     </section>
@@ -120,11 +118,13 @@
     <section id="perangkat" class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
             <div class="lg:col-span-5 bg-white rounded-3xl overflow-hidden border border-air-cyan/25 shadow-sm flex flex-col">
-                <img src="asset/mobile-hero.jpeg"
-                     onerror="this.onerror=null;this.src='https://placehold.co/800x500/E4F9F6/002B30?text=Colok+Sendiri+Tanpa+Teknisi'"
-                     alt="Penggunaan MyRepublic Air di perangkat mobile"
-                     class="w-full h-56 object-cover"
-                     loading="lazy" />
+                <div class="w-full bg-air-mint/50 flex items-center justify-center p-2">
+                    <img src="asset/mobile-hero.jpeg"
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x500/E4F9F6/002B30?text=Colok+Sendiri+Tanpa+Teknisi'"
+                         alt="Penggunaan MyRepublic Air di perangkat mobile"
+                         class="w-full h-auto max-h-[380px] object-contain rounded-2xl"
+                         loading="lazy" />
+                </div>
                 <div class="p-5 flex-1 flex flex-col justify-between">
                     <div>
                         <h2 class="text-lg font-extrabold text-air-teal">Colok Sendiri, Tanpa Teknisi</h2>
@@ -151,13 +151,14 @@
                 <div class="bg-white rounded-3xl p-5 border border-air-pink/25 shadow-sm sm:col-span-2">
                     <div class="flex flex-wrap items-center justify-between gap-3">
                         <div>
-                            <h3 class="font-extrabold text-air-teal">Bonus Hiburan Vidio</h3>
+                            <h3 class="font-extrabold text-air-teal flex items-center gap-1.5">
+                                <span>Bonus Hiburan</span>
+                                <img src="asset/logo-vidio.svg" alt="Vidio" class="h-4 w-auto inline-block" />
+                            </h3>
                             <p class="mt-1 text-sm text-slate-600">Starter (27 tayangan), Basic (44 tayangan), atau Platinum (61 tayangan).</p>
                         </div>
                         <span class="inline-flex items-center gap-1.5 bg-air-pink/10 text-air-pink font-extrabold text-xs px-3 py-1.5 rounded-full">
-                            <svg class="h-4 w-auto inline-block" viewBox="0 0 88 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Vidio">
-                                <text x="0" y="21" fill="#FF2662" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">vidio</text>
-                            </svg>
+                            <img src="asset/logo-vidio.svg" alt="Vidio" class="h-4 w-auto" />
                             <span>Included</span>
                         </span>
                     </div>
@@ -360,7 +361,7 @@
         const FWA_CHECK_ENDPOINT = "/api/cek-fwa";
         let modemMode = "rental";
 
-        const VIDIO_LOGO_INLINE = `<svg class="h-3.5 w-auto inline-block -mt-0.5" viewBox="0 0 88 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Vidio"><text x="0" y="21" fill="#FF2662" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="-0.5">vidio</text></svg>`;
+        const VIDIO_LOGO_IMG = `<img src="asset/logo-vidio.svg" alt="Vidio" class="h-3.5 w-auto inline-block align-middle -mt-0.5" />`;
 
         const PACKAGES = [
             {
@@ -370,7 +371,7 @@
                 rentalBase: "115.000",
                 beliPrice: "111.000",
                 beliBase: "100.000",
-                bonus: `Bonus ${VIDIO_LOGO_INLINE} Starter (27 tayangan)`,
+                bonus: `Bonus ${VIDIO_LOGO_IMG} Starter (27 tayangan)`,
                 popular: true
             },
             {
@@ -380,7 +381,7 @@
                 rentalBase: "135.000",
                 beliPrice: "133.200",
                 beliBase: "120.000",
-                bonus: `Bonus ${VIDIO_LOGO_INLINE} Basic (44 tayangan)`,
+                bonus: `Bonus ${VIDIO_LOGO_IMG} Basic (44 tayangan)`,
                 popular: false
             },
             {
@@ -390,7 +391,7 @@
                 rentalBase: "145.000",
                 beliPrice: "144.300",
                 beliBase: "130.000",
-                bonus: `Bonus ${VIDIO_LOGO_INLINE} Platinum (61 tayangan)`,
+                bonus: `Bonus ${VIDIO_LOGO_IMG} Platinum (61 tayangan)`,
                 popular: false
             }
         ];
