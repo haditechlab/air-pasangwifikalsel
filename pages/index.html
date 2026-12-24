@@ -58,54 +58,53 @@
 
             <a id="navWaBtn" href="#" target="_blank" rel="noopener noreferrer"
                class="inline-flex items-center gap-1.5 bg-air-lime hover:brightness-95 text-air-dark font-extrabold text-xs sm:text-sm px-4 py-2 rounded-full shadow transition whitespace-nowrap">
-                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-4 h-4 shrink-0" />
                 <span>Chat WA</span>
             </a>
         </div>
     </header>
 
-    <!-- Hero Section (Background Modem + Box, Judul di Layer Depan) -->
-    <section class="relative overflow-hidden bg-air-dark text-white py-16 sm:py-24 lg:py-28 px-4 sm:px-6 lg:px-8">
-        <!-- Background Image Layer -->
-        <img src="asset/modem-box.jpeg"
-             onerror="this.onerror=null;this.src='https://placehold.co/1600x900/002B30/00D2D4?text=Modem+MyRepublic+Air'"
-             alt="Modem MyRepublic Air dan box kemasan"
-             class="absolute inset-0 w-full h-full object-cover object-center opacity-40"
-             loading="eager" />
-        <!-- Gradient Overlay Layer -->
-        <div class="absolute inset-0 bg-gradient-to-r from-air-dark/95 via-air-teal/85 to-air-dark/65"></div>
+    <!-- Hero Section (Foto Utama di Atas, Judul & Sub Judul di Bawah) -->
+    <section class="bg-air-dark text-white">
+        <!-- Foto Utama Paling Atas -->
+        <div class="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8">
+            <img src="asset/modem-box.jpeg"
+                 onerror="this.onerror=null;this.src='https://placehold.co/1600x900/002B30/00D2D4?text=Modem+MyRepublic+Air'"
+                 alt="Modem MyRepublic Air dan box kemasan"
+                 class="w-full h-auto max-h-[420px] sm:max-h-[480px] object-cover object-center rounded-3xl border border-air-cyan/30 shadow-2xl"
+                 loading="eager" />
+        </div>
 
-        <div class="max-w-7xl mx-auto relative z-10">
-            <div class="max-w-3xl text-center lg:text-left">
-                <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-air-cyan/30 text-air-cyan text-xs sm:text-sm font-bold shadow-sm mb-5">
-                    <span class="w-2 h-2 rounded-full bg-air-lime animate-pulse"></span>
-                    <span>Tanpa Tarik Kabel • Cek Lokasi Gratis</span>
-                    <span class="inline-flex items-center gap-1.5 bg-white text-air-pink text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full shadow-sm">
-                        Bonus
-                        <img src="asset/logo-vidio.svg" alt="Vidio" class="h-3.5 w-auto inline-block" />
-                    </span>
-                </div>
-
-                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight drop-shadow-md">
-                    Belum Tercover Fiber? WiFi Unlimited <span class="text-air-cyan">Tanpa Tarik Kabel.</span>
-                </h1>
-                <p class="mt-4 text-sm sm:text-lg text-air-mint/95 max-w-2xl mx-auto lg:mx-0 leading-relaxed drop-shadow">
-                    Kecepatan hingga <strong class="text-white">100 Mbps</strong> tanpa batas kuota. Paket Hemat rental mulai <strong class="text-air-lime">Rp 127.650 / 30 hari</strong> (sudah termasuk PPN 11%). Cek dulu titik lokasimu sebelum daftar.
-                </p>
-
-                <div class="mt-7 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
-                    <a href="#cek-lokasi" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-air-lime hover:brightness-95 text-air-dark font-extrabold text-sm sm:text-base px-7 py-3.5 rounded-full shadow-lg transition">
-                        <i data-lucide="crosshair" class="w-4 h-4"></i>
-                        <span>Cek Lokasiku Sekarang</span>
-                    </a>
-                    <a id="heroWaBtn" href="#" target="_blank" rel="noopener noreferrer"
-                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 backdrop-blur-sm hover:bg-white/25 border border-air-cyan/40 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition">
-                        <i data-lucide="message-circle" class="w-4 h-4 text-air-cyan"></i>
-                        <span>Konsultasi WhatsApp</span>
-                    </a>
-                </div>
-                <p class="mt-3 text-xs text-air-mint/85">Gratis cek • Bayar lewat Virtual Account resmi setelah terverifikasi</p>
+        <!-- Judul & Sub Judul di Bawah Foto -->
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 text-center">
+            <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-air-cyan/30 text-air-cyan text-xs sm:text-sm font-bold shadow-sm mb-4">
+                <span class="w-2 h-2 rounded-full bg-air-lime animate-pulse"></span>
+                <span>Tanpa Tarik Kabel • Cek Lokasi Gratis</span>
+                <span class="inline-flex items-center gap-1.5 bg-white text-air-pink text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full shadow-sm">
+                    Bonus
+                    <img src="asset/logo-vidio.svg" alt="Vidio" class="h-3.5 w-auto inline-block" />
+                </span>
             </div>
+
+            <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+                Belum Tercover Fiber? WiFi Unlimited <span class="text-air-cyan">Tanpa Tarik Kabel.</span>
+            </h1>
+            <p class="mt-4 text-sm sm:text-lg text-air-mint/90 max-w-2xl mx-auto leading-relaxed">
+                Kecepatan hingga <strong class="text-white">100 Mbps</strong> tanpa batas kuota. Paket Hemat rental mulai <strong class="text-air-lime">Rp 127.650 / 30 hari</strong>. Cek dulu titik lokasimu sebelum daftar.
+            </p>
+
+            <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                <a href="#cek-lokasi" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-air-lime hover:brightness-95 text-air-dark font-extrabold text-sm sm:text-base px-7 py-3.5 rounded-full shadow-lg transition">
+                    <i data-lucide="crosshair" class="w-4 h-4"></i>
+                    <span>Cek Lokasiku Sekarang</span>
+                </a>
+                <a id="heroWaBtn" href="#" target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-air-cyan/40 text-white font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-4 h-4 shrink-0" />
+                    <span>Konsultasi WhatsApp</span>
+                </a>
+            </div>
+            <p class="mt-3 text-xs text-air-mint/75">Gratis cek • Bayar lewat Virtual Account resmi setelah terverifikasi</p>
         </div>
     </section>
 
@@ -115,15 +114,15 @@
             <div class="lg:col-span-5 bg-white rounded-3xl overflow-hidden border border-air-cyan/25 shadow-sm flex flex-col">
                 <div class="w-full bg-air-mint/50 flex items-center justify-center p-2">
                     <img src="asset/mobile-hero.jpeg"
-                         onerror="this.onerror=null;this.src='https://placehold.co/800x500/E4F9F6/002B30?text=Colok+Sendiri+Tanpa+Teknisi'"
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x500/E4F9F6/002B30?text=Buka+Box+Colok+Listrik+Online'"
                          alt="Penggunaan MyRepublic Air di perangkat mobile"
                          class="w-full h-auto max-h-[380px] object-contain rounded-2xl"
                          loading="lazy" />
                 </div>
                 <div class="p-5 flex-1 flex flex-col justify-between">
                     <div>
-                        <h2 class="text-lg font-extrabold text-air-teal">Colok Sendiri, Tanpa Teknisi</h2>
-                        <p class="mt-1.5 text-sm text-slate-600">Ikuti panduan di dalam box. Cocok untuk rumah, kos, maupun ruko di Kalimantan Selatan.</p>
+                        <h2 class="text-lg font-extrabold text-air-teal">Buka Box, Colok Listrik, Langsung Online!</h2>
+                        <p class="mt-1.5 text-sm text-slate-600">Aktif dalam hitungan menit tanpa tunggu jadwal teknisi atau bor tembok. Praktis untuk rumah, kos, hingga tempat usaha di Kalimantan Selatan.</p>
                     </div>
                 </div>
             </div>
@@ -144,18 +143,12 @@
                     <p class="mt-1.5 text-sm text-slate-600">Kualitas sinyal bergantung jarak &amp; kondisi titik rumah dari pemancar BTS FWA.</p>
                 </div>
                 <div class="bg-white rounded-3xl p-5 border border-air-pink/25 shadow-sm sm:col-span-2">
-                    <div class="flex flex-wrap items-center justify-between gap-3">
-                        <div>
-                            <h3 class="font-extrabold text-air-teal flex items-center gap-1.5">
-                                <span>Bonus Hiburan</span>
-                                <img src="asset/logo-vidio.svg" alt="Vidio" class="h-4 w-auto inline-block" />
-                            </h3>
-                            <p class="mt-1 text-sm text-slate-600">Starter (27 tayangan), Basic (44 tayangan), atau Platinum (61 tayangan).</p>
-                        </div>
-                        <span class="inline-flex items-center gap-1.5 bg-air-pink/10 text-air-pink font-extrabold text-xs px-3 py-1.5 rounded-full">
-                            <img src="asset/logo-vidio.svg" alt="Vidio" class="h-4 w-auto" />
-                            <span>Included</span>
-                        </span>
+                    <div>
+                        <h3 class="font-extrabold text-air-teal flex items-center gap-1.5">
+                            <span>Bonus Hiburan</span>
+                            <img src="asset/logo-vidio.svg" alt="Vidio" class="h-4 w-auto inline-block" />
+                        </h3>
+                        <p class="mt-1 text-sm text-slate-600">Starter (27 tayangan), Basic (44 tayangan), atau Platinum (61 tayangan).</p>
                     </div>
                 </div>
             </div>
@@ -189,7 +182,7 @@
                 </div>
                 <div>
                     <h3 class="font-extrabold text-air-teal text-sm sm:text-base">Skema Rental Modem (Sewa)</h3>
-                    <p class="text-xs sm:text-sm text-slate-600 mt-1"><strong>Promo Bebas Biaya Deposit</strong> dari harga normal <strong>Rp 200.000*</strong> (inc. PPN 11%: <strong>Rp 222.000</strong>).</p>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1"><strong>Promo Bebas Biaya Deposit</strong> dari harga normal <strong>Rp 200.000*</strong> (<strong>Rp 222.000</strong>).</p>
                 </div>
             </div>
             <div class="bg-white rounded-2xl p-5 border border-air-cyan/30 flex items-start gap-4">
@@ -198,7 +191,7 @@
                 </div>
                 <div>
                     <h3 class="font-extrabold text-air-teal text-sm sm:text-base">Skema Beli Modem</h3>
-                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Harga modem <strong>Rp 850.000*</strong> (inc. PPN 11%: <strong>Rp 943.500</strong>). Perangkat menjadi hak milik &amp; biaya per 30 hari lebih hemat.</p>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1">Harga modem <strong>Rp 850.000*</strong> (<strong>Rp 943.500</strong>). Perangkat menjadi hak milik &amp; biaya per 30 hari lebih hemat.</p>
                 </div>
             </div>
         </div>
@@ -256,7 +249,7 @@
                         <input id="inputKec" type="text" placeholder="Contoh: Gambut / Jl. A. Yani Km 14" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-air-cyan" />
                     </div>
                     <button type="button" onclick="sendManualToWA()" class="w-full inline-flex items-center justify-center gap-2 bg-air-lime hover:brightness-95 text-air-dark font-extrabold text-sm py-3 rounded-xl shadow transition cursor-pointer">
-                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-4 h-4 shrink-0" />
                         <span>Kirim Lokasi ke WhatsApp</span>
                     </button>
                 </div>
@@ -297,13 +290,8 @@
                 <span class="inline-block px-3 py-1 rounded-full bg-air-mint text-air-teal text-xs font-extrabold uppercase tracking-wider mb-3">Pembayaran Aman</span>
                 <h3 class="text-xl font-black text-air-teal">Bayar lewat Virtual Account resmi</h3>
                 <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-                    Setelah data dan lokasi terverifikasi, Virtual Account dikirim otomatis dari WhatsApp resmi MyRepublic dengan domain resmi:
+                    Setelah data dan lokasi terverifikasi, Virtual Account dikirim otomatis dari WhatsApp resmi MyRepublic.
                 </p>
-                <div class="mt-3 inline-block bg-air-mint border border-air-cyan/40 text-air-teal font-extrabold text-sm px-3.5 py-2 rounded-xl break-all">
-                    freyapay.myrepublic.net.id
-                </div>
-                <p class="mt-3 text-sm text-slate-700">Total bayar pertama paket Air Hemat rental: <strong>Rp 127.650</strong> (inc. PPN 11%).</p>
-                <p class="mt-2 text-sm font-extrabold text-amber-800">Jangan transfer ke rekening pribadi.</p>
             </div>
         </div>
     </section>
@@ -314,7 +302,7 @@
         <div class="space-y-3">
             <details class="bg-white rounded-2xl border border-air-cyan/20 p-5 shadow-sm">
                 <summary class="font-bold text-air-teal cursor-pointer">Bagaimana cara pembayaran yang aman?</summary>
-                <p class="mt-2 text-sm text-slate-600">Pembayaran dilakukan setelah hasil cek lokasi terverifikasi melalui Virtual Account resmi (freyapay.myrepublic.net.id). Hindari transfer ke rekening pribadi.</p>
+                <p class="mt-2 text-sm text-slate-600">Pembayaran dilakukan setelah hasil cek lokasi terverifikasi melalui Virtual Account resmi MyRepublic.</p>
             </details>
             <details class="bg-white rounded-2xl border border-air-cyan/20 p-5 shadow-sm">
                 <summary class="font-bold text-air-teal cursor-pointer">Apakah ini pakai kabel atau tidak?</summary>
@@ -345,7 +333,7 @@
             </a>
             <a id="stickyWaBtn" href="#" target="_blank" rel="noopener noreferrer"
                class="inline-flex items-center justify-center gap-1.5 bg-air-lime text-air-dark font-extrabold text-sm py-3 rounded-full">
-                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-4 h-4 shrink-0" />
                 <span>Chat WA</span>
             </a>
         </div>
@@ -423,8 +411,7 @@
 
             grid.innerHTML = PACKAGES.map(pkg => {
                 const price = modemMode === "rental" ? pkg.rentalPrice : pkg.beliPrice;
-                const base = modemMode === "rental" ? pkg.rentalBase : pkg.beliBase;
-                const href = waLink(`[LP Air] Halo, saya mau cek & daftar ${pkg.name} (${modeLabel}, Rp ${price}/30 hari inc. PPN). Lokasi saya di: `);
+                const href = waLink(`[LP Air] Halo, saya mau cek & daftar ${pkg.name} (${modeLabel}, Rp ${price}/30 hari). Lokasi saya di: `);
                 return `
                     <div class="rounded-3xl p-6 sm:p-7 flex flex-col justify-between ${
                         pkg.popular
@@ -440,9 +427,8 @@
                             <div class="mt-4 pb-4 border-b ${pkg.popular ? "border-white/15" : "border-slate-100"}">
                                 <div class="flex items-baseline gap-1 flex-wrap">
                                     <span class="text-3xl sm:text-4xl font-black"><sup class="text-sm sm:text-base font-extrabold mr-0.5 align-super">Rp</sup>${price}</span>
-                                    <span class="text-xs opacity-80">/ 30 hari (inc. PPN)</span>
+                                    <span class="text-xs opacity-80">/ 30 hari</span>
                                 </div>
-                                <div class="text-[11px] mt-1 opacity-75">Harga dasar sebelum PPN 11%: Rp ${base}</div>
                             </div>
                             <ul class="mt-4 space-y-2.5 text-sm ${pkg.popular ? "text-air-mint" : "text-slate-700"}">
                                 <li>✓ Unlimited tanpa kuota</li>
@@ -454,6 +440,7 @@
                            class="mt-6 w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl font-extrabold text-sm transition ${
                                pkg.popular ? "bg-air-lime text-air-dark hover:brightness-95" : "bg-air-teal text-white hover:bg-air-dark"
                            }">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-4 h-4 shrink-0" />
                             <span>Daftar ${pkg.name} via WA</span>
                         </a>
                     </div>
