@@ -64,11 +64,6 @@
         </div>
     </header>
 
-    <!-- Hero Section (2-Column CTWA) -->
-    <section class="relative overflow-hidden bg-gradient-to-br from-air-dark via-air-teal to-[#00444C] text-white py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
-            <div class="lg:col-span-7 text-center lg:text-left">
-                <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-air-cyan/30 text-air-cyan text-xs sm:text-sm font-bold shadow-sm mb-5">
     <!-- Hero Section (Background Modem + Box, Judul di Layer Depan) -->
     <section class="relative overflow-hidden bg-air-dark text-white py-16 sm:py-24 lg:py-28 px-4 sm:px-6 lg:px-8">
         <!-- Background Image Layer -->
@@ -444,7 +439,7 @@
                             <p class="text-xs font-bold ${pkg.popular ? "text-air-cyan" : "text-air-teal"}">${pkg.speed} • ${modeLabel}</p>
                             <div class="mt-4 pb-4 border-b ${pkg.popular ? "border-white/15" : "border-slate-100"}">
                                 <div class="flex items-baseline gap-1 flex-wrap">
-                                    <span class="text-3xl sm:text-4xl font-black">Rp ${price}</span>
+                                    <span class="text-3xl sm:text-4xl font-black"><sup class="text-sm sm:text-base font-extrabold mr-0.5 align-super">Rp</sup>${price}</span>
                                     <span class="text-xs opacity-80">/ 30 hari (inc. PPN)</span>
                                 </div>
                                 <div class="text-[11px] mt-1 opacity-75">Harga dasar sebelum PPN 11%: Rp ${base}</div>
