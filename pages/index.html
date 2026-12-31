@@ -254,19 +254,23 @@
                     <div class="flex items-center justify-between text-[10px] text-gray-400 mb-2">
                         <span>Iklan Sponsor kami</span>
                         <div class="flex items-center gap-1.5">
-                            <span>&lt; 1 / 2 &gt;</span>
+                            <span id="shopeeNav" class="hidden items-center gap-1">
+                                <button type="button" onclick="showShopee(-1)" aria-label="Produk sebelumnya" class="px-1.5 hover:text-air-teal">&lt;</button>
+                                <span id="shopeePage"></span>
+                                <button type="button" onclick="showShopee(1)" aria-label="Produk berikutnya" class="px-1.5 hover:text-air-teal">&gt;</button>
+                            </span>
                             <span class="font-bold">Iklan Shopee</span>
                         </div>
                     </div>
                     <div class="flex items-start gap-3 bg-gray-50 p-3 rounded-xl border border-gray-100">
                         <div class="w-12 h-12 bg-white rounded-lg border border-gray-200 flex items-center justify-center shrink-0 p-1">
-                            <img src="asset/mobile-hero.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/100x100/FFF/000?text=WiFi'" alt="Modem" class="object-contain max-h-full" />
+                            <img id="shopeeImg" alt="" class="object-contain max-h-full" />
                         </div>
                         <div class="flex-1 min-w-0">
-                            <h4 class="text-[11px] font-bold text-gray-900 truncate">Filiy MF906 Pocket WiFi 4G LTE Unlock All Operator</h4>
-                            <p class="text-[9px] text-gray-500 mt-0.5 line-clamp-1">modem WiFi Portable 10 Device Smart LCD 3000mAh MiFi</p>
+                            <h4 id="shopeeName" class="text-[11px] font-bold text-gray-900 truncate"></h4>
+                            <p id="shopeeDesc" class="text-[9px] text-gray-500 mt-0.5 line-clamp-1"></p>
                             <div class="flex items-center justify-between mt-1.5">
-                                <span class="text-air-teal font-bold text-xs">Rp241.530</span>
+                                <span id="shopeePrice" class="text-air-teal font-bold text-xs"></span>
                                 <span class="text-[9px] text-gray-400 font-medium">GRATIS ONGKIR</span>
                                 <a id="shopeeBtn" href="#" target="_blank" rel="sponsored noopener noreferrer" class="border border-air-teal text-air-teal text-[9px] font-extrabold px-2.5 py-1 rounded-md hover:bg-air-mint transition flex items-center gap-0.5">
                                     Cek di Shopee <i data-lucide="external-link" class="w-2.5 h-2.5"></i>
@@ -406,8 +410,23 @@
     <script>
         const WA_PHONE = "6281347536097";
         const FWA_CHECK_ENDPOINT = "/api/cek-fwa";
-        // TEMPEL LINK AFILIASI SHOPEE DI SINI. Selama kosong, kotak iklan disembunyikan.
-        const SHOPEE_AFFILIATE_URL = "https://s.shopee.co.id/Lq0Hd0Jm3";
+        // PRODUK IKLAN SHOPEE. Produk tanpa url tidak ditampilkan.
+        const SHOPEE_PRODUCTS = [
+            {
+                url: "https://s.shopee.co.id/70MuFViT4W",
+                name: "AVIDUS S80T Mini UPS 7800mAh Cadangan Darurat Saat PLN Listrik Padam Router Wifi Modem",
+                desc: "AVIDUS UPS Mini 12V – Seri S36/S60/S80 dan S36T/S60T/S80T",
+                price: "Rp129.000",
+                image: "asset/shopee-1.jpg"
+            },
+            {
+                url: "https://s.shopee.co.id/8poYR79V16",   // link afiliasi produk ke-2
+                name: "Repeater WiFi 1200Mbps Dual Band 2.4GHz 6 Antena Sinyal Kuat WiFi Extender Penguat Sinyal Internet Rumah",
+                desc: "WiFi Repeater 300Mbps – Penguat Sinyal WiFi",
+                price: "Rp110.900",
+                image: "asset/shopee-2.jpg"
+            }
+        ];
         let modemMode = "rental";
 
         const VIDIO_LOGO_IMG = `<img src="asset/logo-vidio.svg" alt="Vidio" class="h-3.5 w-auto inline-block align-middle -mt-0.5" />`;
@@ -447,6 +466,25 @@
 
         function escapeHtml(text) {
             return String(text).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+        }
+
+        let shopeeIndex = 0;
+        function showShopee(step) {
+            const items = SHOPEE_PRODUCTS.filter(p => p.url);
+            if (!items.length) return;
+            shopeeIndex = (shopeeIndex + step + items.length) % items.length;
+            const item = items[shopeeIndex];
+            const img = document.getElementById("shopeeImg");
+            img.onerror = () => { img.onerror = null; img.src = "https://placehold.co/100x100/FFF/002B30?text=Foto"; };
+            img.src = item.image;
+            img.alt = item.name;
+            document.getElementById("shopeeName").textContent = item.name;
+            document.getElementById("shopeeDesc").textContent = item.desc;
+            document.getElementById("shopeePrice").textContent = item.price;
+            document.getElementById("shopeeBtn").href = item.url;
+            document.getElementById("shopeePage").textContent = `${shopeeIndex + 1} / ${items.length}`;
+            if (items.length > 1) document.getElementById("shopeeNav").classList.replace("hidden", "flex");
+            document.getElementById("shopeeAd").classList.remove("hidden");
         }
 
         function waLink(msg) {
@@ -697,10 +735,7 @@
                 const el = document.getElementById(id);
                 if (el) el.href = waLink(defaultMsg);
             });
-            if (SHOPEE_AFFILIATE_URL) {
-                document.getElementById("shopeeBtn").href = SHOPEE_AFFILIATE_URL;
-                document.getElementById("shopeeAd").classList.remove("hidden");
-            }
+            showShopee(0);
             renderPackages();
             initMap();
             if (window.lucide) lucide.createIcons();
